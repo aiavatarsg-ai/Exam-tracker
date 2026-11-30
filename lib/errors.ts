@@ -14,6 +14,12 @@ const KNOWN_MESSAGES: Array<[RegExp, string]> = [
   [/jwt|refresh token|not authenticated/i, "Your session has expired. Sign in again."],
   [/storage|payload too large|exceeds/i, "That file is too large or not an allowed type."],
   [/only two admin accounts/i, "Only two admin accounts can exist."],
+  // A table or RPC the app expects is absent: the live database is behind the
+  // checked-in schema. Named explicitly so it is not swallowed by the
+  // TECHNICAL filter below — "re-run schema.sql" is the actual fix, and hiding
+  // it behind "Something went wrong" costs a pointless support round-trip.
+  [/PGRST205|PGRST202|42P01|could not find the (table|function)|relation .* does not exist/i,
+    "Database update needed — re-run supabase/schema.sql, then reload the page."],
 ];
 
 /** Anything that reads like a schema/query detail is not shown to a user. */

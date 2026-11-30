@@ -35,6 +35,23 @@ type Props = {
   actions?: ReactNode;
 };
 
+/**
+ * A one-line description of a failure that survives odd shapes. Supabase error
+ * objects and DOM exceptions can serialise to `{}` in devtools, which is how a
+ * missing table ends up logged as an unexplained empty object.
+ */
+function errorDetail(err: unknown): string {
+  if (err && typeof err === "object") {
+    const candidate = err as { code?: unknown; message?: unknown };
+    const parts = [
+      typeof candidate.code === "string" ? candidate.code : "",
+      typeof candidate.message === "string" ? candidate.message : "",
+    ].filter(Boolean);
+    if (parts.length) return parts.join(" ");
+  }
+  return String(err);
+}
+
 /** Long enough that a stroke does not write once per pointer move. */
 const SAVE_DEBOUNCE_MS = 900;
 
@@ -120,7 +137,9 @@ export default function BoardCanvas({
         setStatus("saved");
       } catch (err) {
         if (!mountedRef.current) return;
-        console.error("Board could not be loaded", err);
+        // PostgrestError and friends can serialise to `{}` in some devtools, so
+        // print the identifying fields out loud instead of an opaque object.
+        console.error(`Board could not be loaded: ${errorDetail(err)}`, err);
         setDetail(friendlyError(err, "This board could not be loaded."));
         setPhase("error");
       }
