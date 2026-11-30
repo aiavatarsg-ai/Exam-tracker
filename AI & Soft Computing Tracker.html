@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Semester Syllabus Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF2F4;--card:#FFFFFF;--ink:#26323F;--mute:#66727F;--line:#DDE5EA;--on:#FFFFFF;--c1:#B4532F;--c2:#8A6A1F;--c3:#2F7D74;--c4:#3F66A8;--c5:#7A5AA6;--hero1:#46647E;--hero2:#4F7188;--heroink:#FFFFFF;--gold:#F6DDAE;--shadow:0 6px 24px rgba(38,50,63,.07);--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='170'%3E%3Cg font-family='Georgia,serif' font-size='22' font-weight='700' letter-spacing='3' fill='%2326323F' fill-opacity='.07' text-anchor='middle'%3E%3Ctext transform='translate(60 50) rotate(-24)'%3EBylance%3C/text%3E%3Ctext transform='translate(180 135) rotate(-24)'%3EBylance%3C/text%3E%3C/g%3E%3C/svg%3E");interpolate-size:allow-keywords;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121A24;--card:#1A2430;--ink:#E6ECF2;--mute:#9AA8B6;--line:#2B3846;--on:#121A24;--c1:#E9A27E;--c2:#E3C16F;--c3:#7CCDC1;--c4:#9DB8EA;--c5:#C5A9E8;--hero1:#223446;--hero2:#2C4458;--shadow:0 6px 24px rgba(0,0,0,.25);--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='170'%3E%3Cg font-family='Georgia,serif' font-size='22' font-weight='700' letter-spacing='3' fill='%23E6ECF2' fill-opacity='.06' text-anchor='middle'%3E%3Ctext transform='translate(60 50) rotate(-24)'%3EBylance%3C/text%3E%3Ctext transform='translate(180 135) rotate(-24)'%3EBylance%3C/text%3E%3C/g%3E%3C/svg%3E")}}
+:root[data-theme="dark"]{--bg:#121A24;--card:#1A2430;--ink:#E6ECF2;--mute:#9AA8B6;--line:#2B3846;--on:#121A24;--c1:#E9A27E;--c2:#E3C16F;--c3:#7CCDC1;--c4:#9DB8EA;--c5:#C5A9E8;--hero1:#223446;--hero2:#2C4458;--shadow:0 6px 24px rgba(0,0,0,.25);--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='170'%3E%3Cg font-family='Georgia,serif' font-size='22' font-weight='700' letter-spacing='3' fill='%23E6ECF2' fill-opacity='.06' text-anchor='middle'%3E%3Ctext transform='translate(60 50) rotate(-24)'%3EBylance%3C/text%3E%3Ctext transform='translate(180 135) rotate(-24)'%3EBylance%3C/text%3E%3C/g%3E%3C/svg%3E")}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;font-size:16px;line-height:1.5}
+body::after{content:"";position:fixed;inset:0;background-image:var(--wm);background-size:240px 170px;pointer-events:none;z-index:-1}
+.wrap{max-width:720px;margin:0 auto;padding:22px 16px 120px;display:flex;flex-direction:column;gap:16px}
+h1,h2{font-family:'Bricolage Grotesque','Arial Black',sans-serif;margin:0;font-weight:700}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.wrap>*,#days>*{animation:rise .6s ease both}
+.wrap>*:nth-child(2){animation-delay:.05s}.wrap>*:nth-child(3){animation-delay:.1s}.wrap>*:nth-child(4){animation-delay:.15s}
+#days>*:nth-child(2){animation-delay:.06s}#days>*:nth-child(3){animation-delay:.12s}#days>*:nth-child(4){animation-delay:.18s}#days>*:nth-child(5){animation-delay:.24s}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;display:flex;align-items:center;gap:8px;white-space:nowrap;border-radius:999px;padding:8px 16px;transition:background .3s,color .3s,border-color .3s,transform .2s}
+.tab:hover{transform:translateY(-1px)}
+.tab small{font-size:12px;font-weight:700;opacity:.7}
+.tab[aria-selected="true"]{background:var(--hero1);color:#FFFFFF;border-color:var(--hero1);box-shadow:var(--shadow)}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:var(--heroink);border-radius:22px;padding:24px;display:flex;gap:24px;align-items:center;flex-wrap:wrap;box-shadow:var(--shadow)}
+.ring{position:relative;width:128px;height:128px;flex:none}
+.ring svg{transform:rotate(-90deg)}
+.ring .pct{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:32px}
+.kick{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--gold)}
+.hero h1{font-size:28px;line-height:1.15;margin:6px 0 8px}
+.msg{font-size:15px;opacity:.95}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{background:rgba(255,255,255,.14);border-radius:999px;padding:4px 14px;font-size:13px;font-weight:600}
+.next{background:var(--card);border-radius:16px;padding:14px 18px;display:flex;flex-direction:column;gap:2px;box-shadow:var(--shadow)}
+.next b{font-size:12px;letter-spacing:.12em;color:var(--mute)}
+.exam{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.exam input{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;min-height:44px;box-sizing:border-box}
+details.day{background:var(--card);border-radius:18px;border-left:4px solid var(--c);overflow:hidden;box-shadow:var(--shadow);transition:box-shadow .3s}
+details.day::details-content{block-size:0;overflow:hidden;transition:block-size .4s ease,content-visibility .4s allow-discrete}
+details.day[open]::details-content{block-size:auto}
+details.day>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:14px 16px;min-height:44px}
+details.day>summary::-webkit-details-marker{display:none}
+details.day>summary::after{content:"";flex:none;width:8px;height:8px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);transition:transform .35s ease;margin:0 4px 4px 2px}
+details.day[open]>summary::after{transform:rotate(-135deg);margin-bottom:-2px}
+.dn{flex:none;width:46px;height:46px;border-radius:14px;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c);display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px}
+.dt{flex:1;min-width:0}
+.dt h2{font-size:18px}
+.dt small{color:var(--mute);font-size:13px}
+.bar{height:6px;border-radius:3px;background:var(--line);margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:3px;background:var(--c);width:0;transition:width .6s cubic-bezier(.4,0,.2,1)}
+.cnt{font-size:14px;font-weight:700;color:var(--c);white-space:nowrap}
+.body{padding:2px 16px 14px;display:flex;flex-direction:column;gap:2px}
+.g{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--c);margin:12px 0 2px}
+.row{display:flex;align-items:flex-start;gap:4px}
+.row label.it{flex:1;min-width:0}
+label.it{display:flex;gap:14px;align-items:flex-start;padding:9px 8px;min-height:44px;box-sizing:border-box;cursor:pointer;border-radius:12px;transition:background .25s}
+label.it:hover{background:var(--bg)}
+label.it input{position:absolute;opacity:0;width:1px;height:1px}
+.bx{flex:none;width:24px;height:24px;border-radius:50%;border:2px solid var(--c);display:flex;align-items:center;justify-content:center;margin-top:1px;transition:background .3s,transform .3s}
+.bx svg{width:14px;height:14px;stroke:var(--on);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.bx path{stroke-dasharray:16;stroke-dashoffset:16;transition:stroke-dashoffset .35s ease .05s}
+label.it input:checked+.bx{background:var(--c);transform:scale(1.06)}
+label.it input:checked+.bx path{stroke-dashoffset:0}
+label.it input:focus-visible+.bx{outline:3px solid var(--ink);outline-offset:2px}
+.tx{font-size:15px;padding-top:1px;transition:color .3s}
+label.it input:checked~.tx{color:var(--mute);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--mute) 50%,transparent)}
+.del{flex:none;min-width:44px;min-height:44px;padding:0;border:none;background:none;color:var(--mute);font-size:22px;line-height:1;border-radius:12px}
+.del:hover{background:var(--bg)}
+.add{display:flex;gap:8px;margin-top:10px}
+.add input{flex:1;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 14px;min-height:44px;box-sizing:border-box}
+.empty{color:var(--mute);font-size:14px;padding:8px 4px}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;padding-top:10px}
+.thumbs a{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#FFFFFF;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.thumbs a:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.thumbs img{display:block;width:100%;height:auto}
+.thumbs span{display:block;font-size:12px;color:var(--mute);padding:6px 10px;background:var(--card)}
+.dl{display:flex;align-items:center;gap:12px;padding:10px 8px;min-height:44px;box-sizing:border-box;border-radius:12px;color:var(--ink);text-decoration:none;transition:background .25s}
+.dl:hover{background:var(--bg)}
+.dl b{font-weight:600;font-size:15px}
+.dl small{display:block;color:var(--mute);font-size:13px}
+.tag{flex:none;font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent);border-radius:8px;padding:4px 8px}
+.open{margin-left:auto;font-size:13px;font-weight:600;color:var(--c)}
+.view{display:flex;flex-direction:column;gap:16px}
+.view[hidden]{display:none}
+.stack{display:flex;flex-direction:column;gap:12px}
+.panel{background:var(--card);border-radius:18px;padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.panel h2{font-size:18px}
+.panel small{color:var(--mute);font-size:13px;margin-top:-8px}
+.panel input[type=text]{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 14px;min-height:44px;box-sizing:border-box}
+textarea.nt{width:100%;min-height:46vh;resize:vertical;font:inherit;font-size:16px;line-height:1.6;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px;box-sizing:border-box}
+.fc{display:block;width:100%;min-height:240px;padding:0;background:none;border:none;border-radius:18px;perspective:1000px;color:inherit}
+.fci{position:relative;min-height:240px;transition:transform .6s ease;transform-style:preserve-3d}
+.fc.flip .fci{transform:rotateY(180deg)}
+.ff,.fb{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;padding:24px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:18px;line-height:1.5;box-shadow:var(--shadow);overflow:auto;box-sizing:border-box}
+.ff{background:var(--card);color:var(--ink)}
+.fb{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#FFFFFF;transform:rotateY(180deg)}
+.cnav{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;color:var(--mute);font-size:14px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:20;display:flex;gap:2px;padding:6px;background:color-mix(in srgb,var(--card) 86%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;box-shadow:0 10px 30px rgba(38,50,63,.16);max-width:calc(100% - 20px)}
+.dk{display:flex;flex-direction:column;align-items:center;gap:2px;border:none;background:none;border-radius:999px;padding:6px 7px;min-width:50px;min-height:48px;font-size:11px;font-weight:600;color:var(--mute);transition:background .3s,color .3s}
+.dk svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dk[aria-current="page"]{background:var(--hero1);color:#FFFFFF}
+.vw{position:fixed;inset:0;z-index:60;background:rgba(18,26,36,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:12px;padding-top:calc(12px + env(safe-area-inset-top,0px));padding-bottom:calc(12px + env(safe-area-inset-bottom,0px));animation:rise .35s ease both}
+.vp{width:100%;max-width:900px;height:100%;background:var(--card);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden}
+.vh{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.vt{flex:1;min-width:120px;font-size:15px}
+.vc{font-size:13px;color:var(--mute)}
+.vl{font-size:13px;font-weight:600;color:var(--c3);text-decoration:none;padding:10px 6px}
+.vh button{min-width:44px;padding:4px 10px;font-size:20px}
+.vs{flex:1;overflow:auto;background:var(--bg);display:flex;justify-content:center}
+.vs img{display:block;width:100%;max-width:820px;height:auto;align-self:flex-start;background:#FFFFFF}
+.vs iframe{width:100%;height:100%;border:0;background:#FFFFFF}
+.pages{width:100%;max-width:820px;padding:12px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;align-self:flex-start}
+.pages canvas{display:block;background:#FFFFFF;border-radius:8px;box-shadow:var(--shadow)}
+.fl{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.fl::-webkit-scrollbar{display:none}
+.fl button{flex:none;border-radius:999px;padding:8px 14px;white-space:nowrap;transition:background .3s,color .3s}
+.fl button[aria-pressed="true"]{background:var(--hero1);color:#FFFFFF;border-color:var(--hero1)}
+.fl small{opacity:.7;margin-left:2px}
+.ml{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--c3)}
+.panel select{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 14px;min-height:44px;box-sizing:border-box}
+.ff{flex-direction:column;gap:12px}
+.lb{display:flex;flex-direction:column;gap:10px}
+.lbr{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:var(--card);box-shadow:var(--shadow)}
+.lbr.me{outline:2px solid var(--c3)}
+.rk{flex:none;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;background:var(--bg);color:var(--mute)}
+.rk.t{background:color-mix(in srgb,var(--c2) 22%,transparent);color:var(--c2)}
+.lbi{flex:1;min-width:0}
+.lbi b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lbp{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px}
+.subs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:6px}
+.subs span{display:block;font-size:10px;color:var(--mute);margin-bottom:2px}
+.subs i{display:block;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.subs u{display:block;height:100%;background:var(--c3);text-decoration:none;transition:width .6s ease}
+button.it{display:flex;flex:1;min-width:0;gap:14px;align-items:flex-start;padding:9px 8px;min-height:44px;box-sizing:border-box;cursor:pointer;border-radius:12px;border:none;background:none;font:inherit;font-size:16px;font-weight:400;color:var(--ink);text-align:left;touch-action:manipulation}
+button.it:hover{background:var(--bg)}
+button.it[aria-checked="true"] .bx{background:var(--c);transform:scale(1.06)}
+button.it[aria-checked="true"] .bx path{stroke-dashoffset:0}
+button.it[aria-checked="true"] .tx{color:var(--mute);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--mute) 50%,transparent)}
+button.it:focus-visible .bx{outline:3px solid var(--ink);outline-offset:2px}
+.foot{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mute);gap:8px;flex-wrap:wrap}
+button{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 16px;min-height:44px;cursor:pointer;transition:background .25s,border-color .25s}
+button:focus-visible,input:focus-visible{outline:3px solid var(--c3);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tabs" id="tabs" role="tablist" aria-label="Subjects"></div>
+  <section id="v-progress" class="view">
+    <div class="hero">
+      <div class="ring"><svg width="128" height="128" viewBox="0 0 128 128" aria-hidden="true"><circle cx="64" cy="64" r="54" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="12"/><circle id="arc" cx="64" cy="64" r="54" fill="none" stroke="#F6DDAE" stroke-width="12" stroke-linecap="round" stroke-dasharray="339.3" stroke-dashoffset="339.3" style="transition:stroke-dashoffset .4s"/></svg><div class="pct" id="pct" role="img" aria-label="Subject progress">0%</div></div>
+      <div style="flex:1;min-width:200px">
+        <div class="kick" id="kick"></div>
+        <h1>Your syllabus tracker</h1>
+        <div class="msg" id="msg"></div>
+        <div class="stats"><span class="chip" id="s1"></span><span class="chip" id="s2"></span><span class="chip" id="s3"></span></div>
+      </div>
+    </div>
+    <div class="next"><b>NEXT UP</b><span id="next"></span></div>
+    <div class="exam"><label for="ex">Exam date</label><input type="date" id="ex"><span id="left"></span></div>
+    <div id="days" style="display:flex;flex-direction:column;gap:12px"></div>
+    <div class="foot"><span id="saved">Progress saves automatically.</span><button id="reset" type="button">Reset this subject</button></div>
+  </section>
+  <section id="v-syllabus" class="view" hidden><div id="d-syl" class="stack"></div></section>
+  <section id="v-pyq" class="view" hidden><div id="d-pyq" class="stack"></div></section>
+  <section id="v-notes" class="view" hidden><div id="notes" class="stack"></div></section>
+  <section id="v-cards" class="view" hidden><div id="cards" class="stack"></div></section>
+  <section id="v-board" class="view" hidden><div id="board" class="stack"></div></section>
+</div>
+<nav class="dock" id="dock" aria-label="Subject sections"></nav>
+<script>
+const SUBJ=[{k:"aisc",n:"AI & Soft Computing",s:"AI & SC",c:3},{k:"dbs",n:"Database Systems",s:"Database",c:4},{k:"dwm",n:"Data Warehouse & Mining",s:"DWM",c:5},{k:"se",n:"Software Engineering",s:"Software Eng.",c:1},{k:"cn",n:"Computer Network",s:"Networks",c:2}];
+const DAYS=[
+{n:1,t:"Foundations & Search",m:"Module I + II (part 1)",g:[["Module I",["Definition of AI, history, intelligent agents","Agent types, PEAS properties (3 examples)","Nature of environment, rationality","Soft computing: randomness, vagueness, approximation, uncertainty","Soft vs hard computing, applications"]],["Module II · part 1",["Problem formulation (TSP, 8-puzzle, map colouring)","Depth-limited search","Depth-first iterative deepening"]]]},
+{n:2,t:"Informed Search & Games",m:"Module II (part 2)",g:[["Module II · part 2",["Hill climbing (8-puzzle)","A* search: 2 full traces","Constraint satisfaction","Water jug problem","Min-Max algorithm","Alpha-beta pruning: 3 trees","Self-learning: SMA, SMA*"]]]},
+{n:3,t:"Logic & Planning",m:"Module III",g:[["Module III",["Knowledge-based agents","FOL syntax and semantics","FOL translation: 10 sentences","Unification","Forward and backward chaining","Resolution: “West is a criminal”","Resolution: “Is someone smiling?”","Partial-order planning","Hierarchical and conditional planning","Self-learning: Bayesian belief network"]]]},
+{n:4,t:"Neural Networks",m:"Module IV",g:[["Module IV",["Biological vs artificial neuron, ANN elements","McCulloch-Pitts (AND, OR, NOT, XOR)","Activation functions","Hebbian learning","Perceptron: AND, bipolar, 2 epochs","Delta rule and competitive learning","Single and multilayer feed-forward","Backpropagation: 1 iteration","Kohonen SOM: 4 vectors, 2 clusters","Learning VQ","Self-learning: feedback NN, RNN, RBF"]]]},
+{n:5,t:"Memory, Fuzzy & Revision",m:"Module V + VI",g:[["Module V",["Auto and hetero associative memory","BAM","Hopfield network","Self-learning: Hebbian and correlation learning"]],["Module VI",["Fuzzy sets, relations, membership functions","Fuzzy operations and α-cuts","Fuzzy logic, rules and reasoning","Fuzzification","Defuzzification: CoG, MoM, SoM, LoM","Mamdani controller: tipping example","Self-learning: Takagi-Sugeno, ANFIS, CANFIS, GA"]],["Final revision",["One-page formula sheet","Timed mock paper (2 hours)"]]]}
+];
+const AISC_IDS=[];DAYS.forEach(d=>d.g.forEach((g,gi)=>g[1].forEach((t,ii)=>AISC_IDS.push("d"+d.n+"g"+gi+"i"+ii))));
+const NS="http://www.w3.org/2000/svg",KEY="aisc-tracker";
+function norm(s){s=s||{};return{done:s.done||{},exams:s.exams||(s.exam?{aisc:s.exam}:{}),custom:s.custom||{},notes:s.notes||{},cards:s.cards||{},name:s.name||"",subj:s.subj||"aisc",ts:s.ts||0}}
+let state=norm(null),dbDoc=null,timer=null,refs=[],cardUpd=null;
+const $=id=>document.getElementById(id);
+function el(t,a,...k){const e=document.createElement(t);for(const x in (a||{})){if(x==="text")e.textContent=a[x];else if(x==="class")e.className=a[x];else e.setAttribute(x,a[x])}k.forEach(c=>e.append(c));return e}
+const SEED={
+dbs:[["Intro & ER model",["Database vs file system","Three-schema architecture, data independence","ER model: entities, attributes, relationships","Keys, cardinality, participation","Extended ER: specialization, generalization, aggregation","ER to relational mapping"]],["Relational model & SQL",["Relational algebra operators","Tuple and domain relational calculus","SQL DDL and DML","Joins, subqueries, aggregates, GROUP BY","Views, indexes, triggers","Integrity constraints"]],["Normalization",["Functional dependencies, closure, canonical cover","1NF, 2NF, 3NF, BCNF","Lossless join and dependency preservation","Multivalued dependencies and 4NF"]],["Transactions & concurrency",["ACID properties","Conflict and view serializability","Lock-based protocols, 2PL","Timestamp ordering","Deadlock handling"]],["Recovery & storage",["Log-based recovery, checkpoints","Shadow paging","File organisation and indexing","B+ trees and hashing","Query processing and optimisation"]]],
+dwm:[["Data warehousing",["Data warehouse definition and characteristics","OLTP vs OLAP","Star, snowflake, fact constellation schemas","OLAP operations: roll-up, drill-down, slice, dice, pivot","ETL process","Warehouse architecture, data marts"]],["Data mining & preprocessing",["KDD process and mining tasks","Data types and data quality","Cleaning, integration, transformation","Data reduction and discretisation","Similarity and distance measures"]],["Classification",["Decision trees (ID3, C4.5, Gini)","Naive Bayes","k-nearest neighbours","Confusion matrix, precision, recall","Overfitting and cross-validation"]],["Clustering",["k-means","k-medoids","Hierarchical clustering","DBSCAN","Cluster validity"]],["Association rules",["Support, confidence, lift","Apriori algorithm","FP-growth","Frequent itemset numericals"]],["Advanced topics",["Web and text mining","Outlier detection","Applications of data mining"]]],
+se:[["Process models",["Software engineering and the software crisis","Waterfall, incremental, spiral","Agile, Scrum, XP","Prototyping and RAD"]],["Requirements & project management",["Requirements elicitation and SRS","Project planning: WBS, Gantt, PERT/CPM","Cost estimation: COCOMO, function points","Risk management","Software configuration management"]],["Design",["Coupling and cohesion","Architectural styles","UML: use case, class, sequence, activity","DFD and data modelling","Design patterns"]],["Testing",["Verification vs validation","White-box: basis path, cyclomatic complexity","Black-box: equivalence, boundary value","Unit, integration, system, acceptance testing","Regression testing"]],["Quality & maintenance",["Software quality models: McCall, ISO 9126","CMM and CMMI","Reviews and inspections","Types of software maintenance","Reengineering and reverse engineering","DevOps and CI/CD basics"]]],
+cn:[["Intro & physical layer",["OSI vs TCP/IP model","Network topologies and types","Transmission media","Circuit and packet switching","Multiplexing: FDM, TDM","Signal encoding and modulation"]],["Data link layer",["Framing, CRC and checksum","Hamming code","Flow control: stop-and-wait, sliding window","ARQ: Go-Back-N, selective repeat","MAC: ALOHA, CSMA/CD","Ethernet, Wi-Fi 802.11, switches"]],["Network layer",["IPv4 addressing, subnetting, CIDR","IPv6","Routing: distance vector, link state","RIP, OSPF, BGP","ICMP, ARP, DHCP, NAT","Congestion control basics"]],["Transport layer",["UDP vs TCP","TCP connection and three-way handshake","TCP flow and congestion control","Sockets"]],["Application layer & security",["DNS","HTTP, FTP, SMTP, POP3, IMAP","Web caching and CDN","Cryptography basics, firewalls, SSL/TLS"]]]
+};
+function seedOf(k){if(k!=="aisc"&&!state.custom[k]&&SEED[k]){let n=0;state.custom[k]=[];SEED[k].forEach(g=>g[1].forEach(t=>state.custom[k].push({id:k+"-s"+(n++),t:t,g:g[0]})))}return state.custom[k]||[]}
+function idsOf(k){return k==="aisc"?AISC_IDS:seedOf(k).map(x=>x.id)}
+function subj(){return SUBJ.find(s=>s.k===state.subj)||SUBJ[0]}
+function mkItem(id,txt,day,onDel){
+  const inp=el("button",{type:"button",class:"it",role:"checkbox","aria-checked":"false"});
+  Object.defineProperty(inp,"checked",{get(){return this.getAttribute("aria-checked")==="true"},set(v){this.setAttribute("aria-checked",v?"true":"false")}});
+  const sv=document.createElementNS(NS,"svg");sv.setAttribute("viewBox","0 0 16 16");sv.setAttribute("aria-hidden","true");
+  const p=document.createElementNS(NS,"path");p.setAttribute("d","M3 8.5l3.2 3.2L13 4.8");sv.append(p);
+  inp.addEventListener("click",()=>{inp.checked=!inp.checked;if(inp.checked)state.done[id]=1;else delete state.done[id];update();save()});
+  inp.append(el("span",{class:"bx"},sv),el("span",{class:"tx",text:txt}));
+  const row=el("div",{class:"row"},inp);
+  if(onDel){const b=el("button",{class:"del",type:"button","aria-label":"Remove topic: "+txt,text:"×"});b.addEventListener("click",onDel);row.append(b)}
+  refs.push({id,inp,txt,day});return row;
+}
+function build(){
+  const S=subj(),box=$("days");refs=[];cardUpd=null;box.replaceChildren();box.style.animation="none";void box.offsetWidth;box.style.animation="";
+  $("kick").textContent=S.n.toUpperCase();renderDocs();renderNotes();renderCards();
+  if(S.k==="aisc"){
+    DAYS.forEach(d=>{
+      const body=el("div",{class:"body"}),ids=[];
+      d.g.forEach((g,gi)=>{body.append(el("div",{class:"g",text:g[0].toUpperCase()}));g[1].forEach((t,ii)=>{const id="d"+d.n+"g"+gi+"i"+ii;ids.push(id);body.append(mkItem(id,t,d.n))})});
+      const cnt=el("span",{class:"cnt"}),fill=el("i");
+      const sum=el("summary",{},el("span",{class:"dn",text:String(d.n)}),el("div",{class:"dt"},el("h2",{text:d.t}),el("small",{text:d.m}),el("div",{class:"bar"},fill)),cnt);
+      const det=el("details",{class:"day"},sum,body);det.style.setProperty("--c","var(--c"+d.n+")");
+      d.ids=ids;d.cnt=cnt;d.fill=fill;d.det=det;box.append(det);
+    });
+    const first=DAYS.find(d=>!d.ids.every(i=>state.done[i]))||DAYS[0];first.det.open=true;
+    cardUpd=()=>DAYS.forEach(d=>{const c=d.ids.filter(i=>state.done[i]).length;d.cnt.textContent=c===d.ids.length?"Done":c+"/"+d.ids.length;d.fill.style.width=(c/d.ids.length*100)+"%"});
+  }else{
+    const list=seedOf(S.k),body=el("div",{class:"body"});
+    if(!list.length)body.append(el("div",{class:"empty",text:"No topics yet. Add your syllabus topics below and tick them off as you study."}));
+    let pg=null;list.forEach(x=>{if(x.g&&x.g!==pg){pg=x.g;body.append(el("div",{class:"g",text:x.g.toUpperCase()}))}body.append(mkItem(x.id,x.t,null,()=>{state.custom[S.k]=state.custom[S.k].filter(y=>y.id!==x.id);delete state.done[x.id];save();build();update()}))});
+    const inp=el("input",{type:"text",maxlength:"120",placeholder:"Add a topic","aria-label":"New topic"}),add=el("button",{type:"button",text:"Add"});
+    const doAdd=()=>{const v=inp.value.trim();if(!v)return;(state.custom[S.k]=state.custom[S.k]||[]).push({id:S.k+"-"+Date.now().toString(36)+Math.random().toString(36).slice(2,5),t:v.slice(0,120),g:"My topics"});save();build();update();const n=$("days").querySelector("input[type=text]");if(n)n.focus()};
+    add.addEventListener("click",doAdd);inp.addEventListener("keydown",e=>{if(e.key==="Enter")doAdd()});
+    body.append(el("div",{class:"add"},inp,add));
+    const cnt=el("span",{class:"cnt"}),fill=el("i");
+    const sum=el("summary",{},el("span",{class:"dn",text:S.s.charAt(0)}),el("div",{class:"dt"},el("h2",{text:"Your topics"}),el("small",{text:S.n+" · typical topics, edit to match your syllabus"}),el("div",{class:"bar"},fill)),cnt);
+    const det=el("details",{class:"day"},sum,body);det.open=true;det.style.setProperty("--c","var(--c"+S.c+")");
+    box.append(det);
+    cardUpd=()=>{const t=refs.length,c=refs.filter(r=>state.done[r.id]).length;cnt.textContent=t?c+"/"+t:"";fill.style.width=(t?c/t*100:0)+"%"};
+  }
+}
+function msgFor(p,n,t){
+  if(!t)return "Add your topics below to start tracking.";
+  if(p===100)return "Subject complete. Nicely done.";
+  if(p>=75)return "The finish line is in sight. Keep the pace.";
+  if(p>=50)return "Past halfway. The hardest part is behind you.";
+  if(p>=25)return "Momentum is building. One topic at a time.";
+  if(n>0)return "Good start. Every tick counts.";
+  return "Start with one topic. That’s all today needs.";
+}
+function update(){
+  const S=subj(),total=refs.length,done=refs.filter(r=>state.done[r.id]).length,p=total?Math.round(done/total*100):0;
+  refs.forEach(r=>{r.inp.checked=!!state.done[r.id]});
+  $("pct").textContent=p+"%";$("arc").style.strokeDashoffset=String(339.3*(1-(total?done/total:0)));
+  $("msg").textContent=msgFor(p,done,total);
+  $("s1").textContent=done+" / "+total+" topics";$("s3").textContent=(total-done)+" to go";
+  if(S.k==="aisc"){const dd=DAYS.filter(d=>d.ids.every(i=>state.done[i])).length;$("s2").textContent=dd+" / "+DAYS.length+" days done";$("s2").style.display=""}else $("s2").style.display="none";
+  if(cardUpd)cardUpd();
+  const nx=refs.find(r=>!state.done[r.id]);
+  $("next").textContent=!total?"Add a topic to get started.":nx?(nx.day?"Day "+nx.day+": ":"")+nx.txt:"Nothing left here. Revise or move to another subject.";
+  const ex=state.exams[S.k]||"";$("ex").value=ex;
+  if(ex){const diff=Math.ceil((new Date(ex+"T00:00:00")-new Date(new Date().toDateString()))/864e5);
+    $("left").textContent=diff>1?diff+" days to go":diff===1?"Tomorrow. You’ve got this.":diff===0?"Today. Good luck!":"";}else $("left").textContent="";
+  SUBJ.forEach(s=>{const ids=idsOf(s.k),c=ids.filter(i=>state.done[i]).length;s.pct.textContent=ids.length?Math.round(c/ids.length*100)+"%":"–";s.tab.setAttribute("aria-selected",String(s.k===state.subj))});
+}
+const DOCS={aisc:{syl:["ee1e2edcbbedde6905ca1a3d945dd13a","4b0f9253e4e9c4a542a4ce6b5318a0b8","3c1d9ea20b6950afe919e5a5ef86e140","e128735b847ebd595f07d14c074029ea"],pyq:[["AI & Soft Computing paper","Paper 42153 · 80 marks · closest to the new syllabus","6cbb3d8449a1070e2356d3fa27984b6e"],["Nov/Dec 2018","Paper 42103 · 80 marks","3fe658822f77741d913a6190fbbbaa03"],["Dec 2017","QP 24610 · 80 marks","fc50b494551159fa93527ade6858d1cb"],["Dec 2016","QP 811602 · 80 marks","486e88859a9bd395f0472e8b90cb175e"],["May 2016","QP 31334 · 80 marks","dfbedfbacae3c6c1724e08c2146a2c3a"],["Dec 2015","QP 5942 · 80 marks","05e9a750f4b106f409cf6ac89210c1d8"]]}};
+function mkSec(letter,title,sub,kids,c){const sum=el("summary",{},el("span",{class:"dn",text:letter}),el("div",{class:"dt"},el("h2",{text:title}),el("small",{text:sub})));const body=el("div",{class:"body"});kids.forEach(k=>body.append(k));const det=el("details",{class:"day"},sum,body);det.style.setProperty("--c","var(--c"+c+")");return det}
+function renderDocs(){
+  const S=subj(),a=$("d-syl"),b=$("d-pyq"),D=DOCS[S.k];a.replaceChildren();b.replaceChildren();
+  if(!D){const m="No syllabus or papers added for this subject yet.";a.append(el("div",{class:"empty",text:m}));b.append(el("div",{class:"empty",text:m}));return}
+  const th=el("div",{class:"thumbs"});
+  D.syl.forEach((id,i)=>{const im=el("img",{src:"/_blob/"+id,alt:"Syllabus page "+(i+1),loading:"lazy"});const an=el("a",{href:"/_blob/"+id,target:"_blank",rel:"noopener"},im,el("span",{text:"Page "+(i+1)}));an.addEventListener("click",e=>{e.preventDefault();openViewer(D.syl.map((x,j)=>({t:"img",id:x,title:"Syllabus · page "+(j+1)})),i)});th.append(an)});
+  const s1=mkSec("S","Syllabus","Course 2115113 · 4 pages (draft)",[th],S.c);s1.open=true;a.append(s1);
+  const list=D.pyq.map((p,pi)=>{const an=el("a",{class:"dl",href:"/_blob/"+p[2],target:"_blank",rel:"noopener"},el("span",{class:"tag",text:"PDF"}),el("div",{},el("b",{text:p[0]}),el("small",{text:p[1]})),el("span",{class:"open",text:"Preview"}));an.addEventListener("click",e=>{e.preventDefault();openViewer(D.pyq.map(x=>({t:"pdf",id:x[2],title:x[0]+" · "+x[1]})),pi)});return an});
+  const s2=mkSec("Q","Previous year papers",D.pyq.length+" papers (PYQs)",list,S.c);s2.open=true;b.append(s2);
+}
+let vwLast=null,vwTok=0,pdfLib=null;
+function loadPdfJs(){
+  if(window.pdfjsLib)return Promise.resolve(window.pdfjsLib);
+  if(pdfLib)return pdfLib;
+  pdfLib=new Promise((res,rej)=>{const sc=document.createElement("script");sc.src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js";sc.onload=()=>{window.pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";res(window.pdfjsLib)};sc.onerror=()=>{pdfLib=null;rej(new Error("load"))};document.head.append(sc)});
+  return pdfLib;
+}
+async function renderPdf(stage,id,tok){
+  const note=el("div",{class:"empty",style:"padding:24px;align-self:flex-start",text:"Loading paper\u2026"});stage.append(note);
+  try{
+    const lib=await loadPdfJs();
+    const buf=await (await fetch("/_blob/"+id)).arrayBuffer();
+    const doc=await lib.getDocument({data:buf}).promise;
+    if(tok!==vwTok)return;
+    const wrap=el("div",{class:"pages"}),w=Math.max(Math.min(stage.clientWidth,820)-24,260);
+    note.remove();stage.append(wrap);
+    for(let n=1;n<=doc.numPages;n++){
+      const pg=await doc.getPage(n);if(tok!==vwTok)return;
+      const v0=pg.getViewport({scale:1}),vp=pg.getViewport({scale:w/v0.width*Math.min(window.devicePixelRatio||1,2)}),cv=el("canvas");
+      cv.width=vp.width;cv.height=vp.height;cv.style.width="100%";cv.style.height="auto";wrap.append(cv);
+      await pg.render({canvasContext:cv.getContext("2d"),viewport:vp}).promise;
+    }
+  }catch(e){if(tok===vwTok)note.textContent="Couldn\u2019t show this paper here. Use \u201cOpen in new tab\u201d above."}
+}
+function closeViewer(){vwTok++;const o=$("vw");if(o){o.remove();document.body.style.overflow="";if(vwLast&&vwLast.focus)vwLast.focus()}}
+function openViewer(items,i){
+  closeViewer();vwLast=document.activeElement;
+  const ov=el("div",{class:"vw",id:"vw",role:"dialog","aria-modal":"true","aria-label":"Document preview"});
+  const title=el("b",{class:"vt"}),link=el("a",{class:"vl",target:"_blank",rel:"noopener",text:"Open in new tab"}),prev=el("button",{type:"button","aria-label":"Previous",text:"\u2039"}),next=el("button",{type:"button","aria-label":"Next",text:"\u203a"}),cnt=el("span",{class:"vc"}),close=el("button",{type:"button","aria-label":"Close preview",text:"\u00d7"}),stage=el("div",{class:"vs"});
+  function show(){const x=items[i],tok=++vwTok;title.textContent=x.title;link.href="/_blob/"+x.id;cnt.textContent=items.length>1?(i+1)+" / "+items.length:"";stage.replaceChildren();
+    if(x.t==="img")stage.append(el("img",{src:"/_blob/"+x.id,alt:x.title}));else renderPdf(stage,x.id,tok);
+    prev.style.display=next.style.display=items.length>1?"":"none"}
+  prev.addEventListener("click",()=>{i=(i-1+items.length)%items.length;show()});
+  next.addEventListener("click",()=>{i=(i+1)%items.length;show()});
+  close.addEventListener("click",closeViewer);
+  ov.addEventListener("click",e=>{if(e.target===ov)closeViewer()});
+  ov.append(el("div",{class:"vp"},el("div",{class:"vh"},title,cnt,prev,next,link,close),stage));
+  document.body.append(ov);document.body.style.overflow="hidden";show();close.focus();
+}
+document.addEventListener("keydown",e=>{const o=$("vw");if(!o)return;if(e.key==="Escape")closeViewer();const b=o.querySelectorAll("button");if(e.key==="ArrowRight"&&b[1].style.display!=="none")b[1].click();if(e.key==="ArrowLeft"&&b[0].style.display!=="none")b[0].click()});
+const MODS=[["m1","Module I","Intro to AI & Soft Computing"],["m2","Module II","Problem Solving & Search"],["m3","Module III","Knowledge, Reasoning & Planning"],["m4","Module IV","Artificial Neural Networks"],["m5","Module V","Associative Memory"],["m6","Module VI","Fuzzy Systems"]];
+const BUILT={
+m1:[
+["Define Artificial Intelligence.","The study of intelligent agents: systems that perceive their environment and act to achieve goals."],
+["Four views of AI (Russell & Norvig)?","Thinking humanly, acting humanly, thinking rationally, acting rationally."],
+["Turing test?","A machine passes if a human interrogator can’t tell its written answers from a human’s."],
+["Where was AI born?","The 1956 Dartmouth workshop, where John McCarthy coined the term ‘Artificial Intelligence’."],
+["What is an agent?","Anything that perceives its environment through sensors and acts on it through actuators."],
+["Percept vs percept sequence?","Percept: input at one instant. Percept sequence: the complete history of percepts so far."],
+["Agent function vs agent program?","The function maps percept sequences to actions (abstract); the program is its concrete implementation."],
+["What is a rational agent?","One that picks the action expected to maximise its performance measure, given its percepts and knowledge."],
+["Rationality depends on what four things?","Performance measure, prior knowledge, available actions, and the percept sequence so far."],
+["Rational vs omniscient?","Omniscient knows actual outcomes; rational maximises expected performance. Rational isn’t perfect."],
+["What does PEAS stand for?","Performance measure, Environment, Actuators, Sensors."],
+["PEAS for an online English tutor?","P: student’s score gain. E: students, exercises, internet. A: exercises, feedback, corrections. S: typed or spoken answers."],
+["PEAS for a self-driving car?","P: safe, fast, legal, comfortable. E: roads, traffic, pedestrians. A: steering, brake, accelerator. S: cameras, GPS, lidar, speedometer."],
+["Fully vs partially observable?","Fully: sensors give the complete state (chess). Partially: noisy or incomplete sensing (poker, driving)."],
+["Deterministic vs stochastic?","Deterministic: next state fully set by state and action. Stochastic: includes randomness."],
+["Episodic vs sequential?","Episodic: each decision is independent (image classification). Sequential: choices affect the future (chess)."],
+["Static, dynamic, discrete, continuous?","Static: world doesn’t change while thinking. Discrete: finite states and actions; continuous: infinite."],
+["Simple reflex agent?","Acts on the current percept using condition-action rules, with no memory."],
+["Model-based reflex agent?","Keeps an internal model of the world, so it can handle partially observable environments."],
+["Goal-based vs utility-based agent?","Goal-based picks actions that reach a goal; utility-based maximises a utility function to weigh trade-offs."],
+["What is soft computing?","Techniques tolerant of imprecision (fuzzy logic, neural networks, genetic algorithms) giving approximate, low-cost solutions."],
+["Randomness, vagueness, approximation, uncertainty?","Randomness: chance outcomes. Vagueness: imprecise terms like ‘tall’. Approximation: close-enough answers. Uncertainty: incomplete information."],
+["Soft vs hard computing?","Hard: precise, exact, crisp logic. Soft: tolerant of imprecision, approximate, adaptive."],
+["Applications of AI and soft computing?","AI: chatbots, recommenders, autonomous vehicles. Soft computing: fuzzy washing machines, face recognition, GA scheduling."]],
+m2:[
+["Five parts of a problem formulation?","Initial state, actions, transition model, goal test, path cost."],
+["Formulate the 8-puzzle.","State: tile positions. Actions: move blank L/R/U/D. Goal: tiles in order. Cost: 1 per move."],
+["Formulate the TSP.","State: partial tour. Action: go to an unvisited city. Goal: all visited, back at start. Cost: total distance."],
+["Formulate 4-colour map colouring.","State: colours assigned so far. Action: colour a region. Goal: all coloured, no neighbours alike."],
+["Uninformed vs informed search?","Uninformed uses only the problem definition (BFS, DFS). Informed uses a heuristic h(n) (A*, greedy)."],
+["Depth-limited search (DLS)?","DFS with depth limit ℓ. Avoids infinite paths but is incomplete if the goal is deeper. Time O(b^ℓ), space O(bℓ)."],
+["Iterative deepening (DFID)?","Runs DLS with limits 0, 1, 2… until the goal is found. Complete, optimal for unit costs, space O(bd)."],
+["Why is DFID’s repeated work cheap?","Most nodes sit at the deepest level, so regenerating upper levels adds little."],
+["BFS vs DFS properties?","BFS: complete, optimal (equal costs), O(b^d) space. DFS: not complete or optimal, O(bm) space."],
+["What is a heuristic function?","h(n) estimates the cost from n to the goal, e.g. misplaced tiles or Manhattan distance."],
+["Hill climbing algorithm?","Repeatedly move to the best neighbour; stop when none is better. Greedy local search with no memory."],
+["Three problems of hill climbing?","Local maxima, plateaus, and ridges."],
+["How to fix hill climbing’s problems?","Random restarts, sideways moves, stochastic moves, or simulated annealing."],
+["A* evaluation function?","f(n) = g(n) + h(n): cost so far plus estimated cost to the goal."],
+["Admissible heuristic?","One that never overestimates the true cost: h(n) ≤ h*(n). Makes A* tree search optimal."],
+["Consistent (monotone) heuristic?","h(n) ≤ c(n,n′) + h(n′). Implies admissible; f never decreases along a path."],
+["A* properties?","Complete, optimal with an admissible heuristic, but exponential time and memory."],
+["Greedy best-first vs A*?","Greedy uses f = h only (fast, not optimal). A* uses g + h (optimal if admissible)."],
+["What is a CSP?","Variables, domains, and constraints; a solution assigns values satisfying all constraints."],
+["CSP search heuristics?","MRV (fewest legal values), degree heuristic, least-constraining value, plus forward checking."],
+["Water jug: fill 4-gal to hold exactly 2 (4 and 3 gal)?","(4,0)→(1,3)→(1,0)→(0,1)→(4,1)→(2,3). Goal: 2 in the 4-gallon jug."],
+["Zero-sum game?","One player’s gain is exactly the other’s loss (chess, tic-tac-toe)."],
+["Min-Max algorithm?","MAX takes the highest child value, MIN the lowest, propagated up from leaves. Time O(b^m)."],
+["Alpha-beta pruning?","Min-Max with α (best for MAX) and β (best for MIN); prune when α ≥ β. Same result, fewer nodes."],
+["SMA* (memory-bounded A*)?","A* that, when memory is full, drops the worst (highest-f) leaf and backs its value up to its parent."]],
+m3:[
+["Knowledge-based agent?","An agent with a knowledge base, a TELL/ASK interface, and an inference engine to derive new facts."],
+["Propositional logic vs FOL?","FOL adds objects, predicates, functions and quantifiers, so it is far more expressive."],
+["Elements of FOL syntax?","Constants, variables, predicates, functions, connectives, equality, quantifiers ∀ and ∃."],
+["Usual connective with ∀ and with ∃?","∀ pairs with →; ∃ pairs with ∧."],
+["FOL: Every child loves Santa.","∀x Child(x) → Loves(x, Santa)"],
+["FOL: Some birds cannot fly.","∃x Bird(x) ∧ ¬Fly(x)"],
+["FOL: Whoever can read is literate.","∀x CanRead(x) → Literate(x)"],
+["FOL: Anything anyone eats and is not killed by is food.","∀x ∀y (Eats(x,y) ∧ ¬KilledBy(x,y)) → Food(y)"],
+["FOL: Every tree in which an aquatic bird sleeps is beside some lake.","∀t [Tree(t) ∧ ∃b (AquaticBird(b) ∧ SleepsIn(b,t))] → ∃l (Lake(l) ∧ Beside(t,l))"],
+["Unification?","Finding a substitution that makes two expressions identical: UNIFY(Knows(John,x), Knows(y,Mary)) = {y/John, x/Mary}."],
+["MGU and occur check?","MGU is the least restrictive unifier. Occur check blocks binding x to a term containing x, like f(x)."],
+["Forward chaining?","Data-driven: start with facts, fire rules whose premises hold, until the goal appears."],
+["Backward chaining?","Goal-driven: find rules concluding the goal and recursively prove their premises (like Prolog)."],
+["Forward vs backward chaining?","Forward may derive irrelevant facts; backward stays focused on the goal."],
+["Definite (Horn) clause?","A clause with exactly one positive literal: (P1 ∧ … ∧ Pn) → Q."],
+["Resolution rule?","From (A ∨ B) and (¬B ∨ C), infer (A ∨ C)."],
+["Resolution refutation steps?","Convert KB to clauses, add the negated goal, resolve repeatedly, and look for the empty clause."],
+["Steps to convert FOL to clause form?","Remove →/↔, push ¬ inward, standardise variables, Skolemise, drop ∀, distribute ∨ over ∧."],
+["Skolemisation?","Replace ∃ variables with Skolem constants/functions: ∀x ∃y Loves(x,y) becomes Loves(x, F(x))."],
+["CNF of A → (B ↔ C)?","(¬A ∨ ¬B ∨ C) ∧ (¬A ∨ B ∨ ¬C)"],
+["Knowledge engineering steps in FOL?","Identify the task, gather knowledge, choose vocabulary, encode rules and facts, query, debug."],
+["STRIPS action schema?","Action(name, PRECOND: what must hold, EFFECT: add and delete lists)."],
+["Partial-order planning?","Plans with only necessary ordering; parts: actions, ordering constraints, causal links, open preconditions."],
+["Causal link and threat in POP?","A causal link A→p→B says A provides p for B. A threat could delete p in between; fix by promotion or demotion."],
+["Hierarchical planning?","Refines high-level actions into primitive steps using a library of decompositions (HTN)."],
+["Conditional planning?","Plans with sensing and if-then branches to handle uncertainty."],
+["Types of planning?","Classical, partial-order, hierarchical, conditional (contingent), probabilistic, reactive."],
+["Bayesian belief network?","A DAG of random variables; each node has a CPT given its parents."],
+["BBN joint probability and CPT size?","P(x1…xn) = Π P(xi | parents). A Boolean node with k parents needs 2^k values."],
+["Inferences from a BBN?","Causal, diagnostic, intercausal (explaining away) and mixed."]],
+m4:[
+["Parts of a biological neuron?","Dendrites receive, soma processes, axon transmits, synapse links (strength = weight)."],
+["Elements of an ANN?","Neurons, weighted connections, summing junction, bias, activation function, learning rule."],
+["Net input formula?","y_in = b + Σ xi·wi"],
+["McCulloch-Pitts neuron?","Binary threshold unit with fixed weights: fires if Σ wi·xi ≥ θ, else 0."],
+["M-P neuron for AND and OR?","AND: w = (1,1), θ = 2. OR: w = (1,1), θ = 1."],
+["M-P neuron for x1 AND NOT x2?","w1 = 1, w2 = −1, θ = 1."],
+["M-P network for XOR?","Two layers: z1 = x1 ANDNOT x2, z2 = x2 ANDNOT x1, y = z1 OR z2."],
+["Activation functions?","Binary/bipolar step, binary/bipolar sigmoid, tanh, ReLU, linear."],
+["Unipolar (binary) sigmoid?","f(x) = 1/(1+e^(−λx)), range (0,1); f′ = λ f (1 − f)."],
+["Bipolar sigmoid?","f(x) = (1−e^(−λx))/(1+e^(−λx)), range (−1,1); f′ = (λ/2)(1+f)(1−f)."],
+["Unipolar vs bipolar output?","Unipolar: 0 or 1 (or 0 to 1). Bipolar: −1 or +1 (or −1 to 1)."],
+["Supervised vs unsupervised learning?","Supervised uses targets and error (perceptron, backprop). Unsupervised finds structure alone (SOM)."],
+["Hebbian learning rule?","Neurons that fire together wire together: w_new = w_old + xi·y."],
+["Perceptron learning rule?","If y ≠ t: w_new = w_old + α·t·x and b_new = b_old + α·t. Converges if separable."],
+["Perceptron for bipolar AND (w = 0, b = 0, α = 1, θ = 0)?","After the first epoch: w1 = 1, w2 = 1, b = −1. Epoch 2 changes nothing."],
+["Delta rule?","Δwi = α(t − y_in)·xi: gradient descent on squared error using the net input."],
+["Perceptron vs delta rule?","Perceptron updates only on wrong outputs; delta updates on every pattern using the raw error."],
+["Competitive learning?","Neurons compete; only the winner updates: w_new = w_old + α(x − w_old)."],
+["Single vs multilayer feed-forward?","Single layer solves only linearly separable problems; multilayer (hidden layers) handles XOR-type problems."],
+["Backpropagation steps?","Initialise weights, forward pass, compute error, propagate error back, update weights, repeat."],
+["Backprop deltas for sigmoid?","Output: δk = (tk − yk)·yk(1 − yk). Hidden: δj = (Σ δk·wjk)·zj(1 − zj)."],
+["Role of the learning rate?","Too large: oscillation. Too small: slow learning. Usually between 0 and 1."],
+["Kohonen self-organising map?","Output nodes in a grid compete; winner and neighbours move toward the input: w += α(x − w)."],
+["SOM training steps?","Init weights, pick input, find winner by smallest distance, update winner and neighbours, shrink α and radius."],
+["Learning vector quantization (LVQ)?","Supervised competitive learning: winner moves toward x if classes match, away if not."],
+["Feedback vs feed-forward networks?","Feedback networks have loops, giving memory; feed-forward flows one way."],
+["Recurrent neural network (RNN)?","Recurrent connections carry hidden state across inputs; used for sequences."],
+["Radial basis function network?","Input layer, hidden Gaussian units φ = exp(−‖x−c‖²/2σ²), linear output layer."]],
+m5:[
+["Associative memory?","Stores patterns and retrieves them from partial or noisy cues, by content rather than address."],
+["Auto-associative memory?","Recalls the same pattern from a noisy or partial version; W = Σ sᵀs."],
+["Hetero-associative memory?","Maps an input pattern s to a different output t; W = Σ sᵀt."],
+["Hebb rule for storage matrix?","W = Σp s(p)ᵀ t(p), a sum of outer products."],
+["Auto-associative: store s = [1 1 −1 −1]. W and recall?","W = sᵀs (rows: 1 1 −1 −1, 1 1 −1 −1, −1 −1 1 1, −1 −1 1 1). s·W = [4 4 −4 −4], which thresholds back to s."],
+["Recall rule?","y_in = x·W, then output = bipolar threshold of y_in."],
+["Capacity for orthogonal patterns?","Up to n − 1 mutually orthogonal bipolar patterns of length n."],
+["Cross-talk?","Interference between stored non-orthogonal patterns that distorts recall."],
+["Binary to bipolar conversion?","s = 2x − 1, before building W."],
+["Bidirectional associative memory (BAM)?","Two-layer hetero-associative net: X→Y with W, Y→X with Wᵀ, iterating until stable."],
+["BAM weights and recall?","W = Σ s(p)ᵀ t(p); y = f(xW), x = f(yWᵀ)."],
+["BAM stability?","Iteration reaches a stable pair (x, y) and stops; guaranteed by an energy function."],
+["Hopfield network?","Fully connected recurrent auto-associative net with symmetric weights wij = wji and wii = 0."],
+["Hopfield weights?","wij = Σp si(p)·sj(p) for i ≠ j, wii = 0."],
+["Hopfield update rule?","yi = sign(xi + Σj yj·wji), updating one node at a time in random order."],
+["Hopfield energy function?","E = −½ ΣΣ wij·yi·yj − Σ xi·yi. It never increases, so the net settles in a minimum."],
+["Hopfield capacity?","About 0.15·n patterns for n neurons."],
+["Spurious states?","Stable states that are not stored patterns, such as negatives or mixtures."],
+["Hebbian learning in associative memory?","Strengthen wij when units i and j are active together: Δwij = xi·yj."],
+["Correlation learning?","Δwij = c·xi·tj: weight change proportional to input-target correlation."],
+["Auto vs hetero: examples?","Auto: restore a noisy letter image. Hetero: map a word to its translation."],
+["Why use a Hopfield net as memory?","Content-addressable: a corrupted input rolls downhill in energy to the nearest stored pattern."]],
+m6:[
+["What is a fuzzy set?","Each element has a membership degree μ(x) in [0,1]: A = {(x, μA(x))}."],
+["Crisp vs fuzzy set?","Crisp: membership 0 or 1 (sharp). Fuzzy: gradual membership between 0 and 1."],
+["Support, core, height?","Support: μ > 0. Core: μ = 1. Height: maximum μ."],
+["Fuzzy union, intersection, complement?","max(μA, μB), min(μA, μB), and 1 − μA."],
+["Triangular membership function?","μ(x) = max(min((x−a)/(b−a), (c−x)/(c−b)), 0)."],
+["Trapezoidal membership function?","μ(x) = max(min((x−a)/(b−a), 1, (d−x)/(d−c)), 0): flat top between b and c."],
+["Gaussian membership function?","μ(x) = exp(−(x−c)²/(2σ²)); c is the centre, σ the width."],
+["Sigmoid membership function?","μ(x) = 1/(1+e^(−a(x−c))); open-ended, good for ‘high’ or ‘low’."],
+["0.5-cut and strong 0.5-cut of A = {(1,0.2),(2,0.5),(3,0.8),(4,1),(5,0.7),(6,0.3)}?","α-cut {2,3,4,5}; strong α-cut {3,4,5}."],
+["α-cut definition?","Aα = {x : μA(x) ≥ α}. The strong α-cut uses μA(x) > α."],
+["Fuzzy relation?","A fuzzy subset of A×B giving a degree μR(x,y) to each pair, stored as a matrix."],
+["Max-min composition?","(R∘S)(x,z) = max over y of min(μR(x,y), μS(y,z))."],
+["Linguistic variable and hedges?","A variable with word values (cold, warm, hot); hedges like ‘very’ (μ²) modify them."],
+["Structure of a fuzzy rule?","IF x is A AND y is B THEN z is C, with AND = min and OR = max."],
+["Steps of a fuzzy inference system?","Fuzzification, rule evaluation, aggregation, defuzzification."],
+["Fuzzification vs defuzzification?","Fuzzification turns crisp inputs into memberships; defuzzification turns the fuzzy output into one crisp value."],
+["Centre of gravity method?","x* = ∫μ(x)·x dx / ∫μ(x) dx, the centroid of the aggregated output."],
+["Mean, smallest, largest of max?","MoM: average of x at maximum μ. SoM: smallest such x. LoM: largest such x."],
+["Mamdani FIS?","Fuzzy consequents, aggregated with max and defuzzified (often by centroid); intuitive for control."],
+["Mamdani tipping controller?","Inputs service and food (0–10); output tip (cheap, average, generous); rules like IF service poor THEN tip cheap; centroid gives the tip."],
+["Takagi-Sugeno (TSK) model?","Consequent is a function: IF x is A AND y is B THEN z = px + qy + r; output is a weighted average."],
+["Mamdani vs Sugeno?","Mamdani: fuzzy outputs, needs defuzzification. Sugeno: crisp functions, more efficient, suits adaptive tuning."],
+["ANFIS?","Adaptive Neuro-Fuzzy Inference System: a Sugeno FIS as a 5-layer adaptive network, trained with a hybrid of least squares and gradient descent."],
+["CANFIS?","Co-active neuro-fuzzy inference system: extends ANFIS with multiple outputs and neural-network consequents."],
+["Genetic algorithm?","Evolution-inspired optimiser: a population of chromosomes improved by selection, crossover and mutation."],
+["Chromosome, fitness, crossover, mutation?","Chromosome: encoded solution. Fitness: quality score. Crossover: swap parts of two parents. Mutation: random small change."],
+["Steps of a genetic algorithm?","Initialise population, evaluate fitness, select parents, crossover, mutate, form the next generation, repeat."]]
+};
+let cfilter={},flipped=false,cidx={},perm={};
+function customOf(k){return (state.cards[k]||[]).filter(c=>!/^s\d+$/.test(c.id))}
+function deckFor(k,f){
+  const d=[];
+  if(k==="aisc")MODS.forEach(m=>{if(f==="all"||f===m[0])BUILT[m[0]].forEach((c,i)=>d.push({id:"b"+m[0]+"-"+i,q:c[0],a:c[1],m:m[0],b:1}))});
+  customOf(k).forEach(c=>{if(f==="all"||f==="mine"||c.m===f)d.push(c)});
+  const o=perm[k+f];if(o)d.sort((x,y)=>{const a=o.indexOf(x.id),b=o.indexOf(y.id);return (a<0?1e9:a)-(b<0?1e9:b)});
+  return d;
+}
+function renderNotes(){
+  const S=subj(),box=$("notes");box.replaceChildren();
+  const ta=el("textarea",{class:"nt","aria-label":"Notes for "+S.n,placeholder:"Formulas, tricks, things to revisit…"});
+  ta.value=state.notes[S.k]||"";
+  ta.addEventListener("input",()=>{state.notes[S.k]=ta.value;save()});
+  box.append(el("div",{class:"panel"},el("h2",{text:"Notes"}),el("small",{text:S.n+" · saved as you type"}),ta));
+}
+function renderCards(){
+  const S=subj(),box=$("cards"),k=S.k,f=cfilter[k]||"all",ck=k+f;box.replaceChildren();
+  const deck=deckFor(k,f),i=Math.min(cidx[ck]||0,Math.max(deck.length-1,0));cidx[ck]=i;
+  box.append(el("div",{class:"panel"},el("h2",{text:"Flashcards"}),el("small",{text:S.n+" · "+deck.length+(deck.length===1?" card":" cards")+" · tap a card to flip"})));
+  if(k==="aisc"){
+    const fl=el("div",{class:"fl",role:"group","aria-label":"Filter by module"});
+    [["all","All"]].concat(MODS.map(m=>[m[0],m[1]]),[["mine","My cards"]]).forEach(x=>{
+      const b=el("button",{type:"button","aria-pressed":String(x[0]===f)},document.createTextNode(x[1]),el("small",{text:" "+deckFor(k,x[0]).length}));
+      b.addEventListener("click",()=>{cfilter[k]=x[0];flipped=false;renderCards()});fl.append(b)});
+    box.append(fl);
+  }
+  if(deck.length){
+    const c=deck[i],fc=el("button",{class:"fc"+(flipped?" flip":""),type:"button","aria-label":"Flip card"});
+    const mod=MODS.find(m=>m[0]===c.m);
+    fc.append(el("div",{class:"fci"},el("div",{class:"ff"},el("span",{class:"ml",text:mod?mod[1]+" · "+mod[2]:"My card"}),el("span",{text:c.q})),el("div",{class:"fb",text:c.a})));
+    fc.addEventListener("click",()=>{flipped=!flipped;fc.classList.toggle("flip",flipped)});
+    const go=d=>{cidx[ck]=(i+d+deck.length)%deck.length;flipped=false;renderCards()};
+    const prev=el("button",{type:"button",text:"Previous"}),next=el("button",{type:"button",text:"Next"}),shuf=el("button",{type:"button",text:"Shuffle"});
+    prev.addEventListener("click",()=>go(-1));next.addEventListener("click",()=>go(1));
+    shuf.addEventListener("click",()=>{const ids=deck.map(x=>x.id);for(let j=ids.length-1;j>0;j--){const r=Math.floor(Math.random()*(j+1));[ids[j],ids[r]]=[ids[r],ids[j]]}perm[ck]=ids;cidx[ck]=0;flipped=false;renderCards()});
+    box.append(fc,el("div",{class:"cnav"},prev,el("span",{text:(i+1)+" / "+deck.length}),next,shuf));
+  }else box.append(el("div",{class:"empty",text:"No cards here yet. Add your own below."}));
+  const q=el("input",{type:"text",maxlength:"200",placeholder:"Question","aria-label":"Question"}),a=el("input",{type:"text",maxlength:"300",placeholder:"Answer","aria-label":"Answer"}),add=el("button",{type:"button",text:"Add card"});
+  const parts=[el("h2",{text:"Create your own card"}),q,a];let sel=null;
+  if(k==="aisc"){sel=el("select",{"aria-label":"Module"},el("option",{value:"",text:"No module (My cards)"}));MODS.forEach(m=>sel.append(el("option",{value:m[0],text:m[1]+" · "+m[2]})));if(/^m\d$/.test(f))sel.value=f;parts.push(sel)}
+  const doAdd=()=>{const qq=q.value.trim(),aa=a.value.trim();if(!qq||!aa)return;(state.cards[k]=state.cards[k]||[]).push({id:"c"+Date.now().toString(36)+Math.random().toString(36).slice(2,4),q:qq,a:aa,m:sel?sel.value:""});
+    if(sel&&sel.value&&f!=="all"&&f!==sel.value)cfilter[k]=sel.value;const nf=cfilter[k]||"all";cidx[k+nf]=Math.max(deckFor(k,nf).length-1,0);flipped=false;save();renderCards();const n=$("cards").querySelector("input[aria-label=Question]");if(n)n.focus()};
+  add.addEventListener("click",doAdd);a.addEventListener("keydown",e=>{if(e.key==="Enter")doAdd()});
+  parts.push(add);box.append(el("div",{class:"panel"},...parts));
+  const mine=customOf(k);
+  if(mine.length){
+    const rows=mine.map(c=>{const d=el("button",{class:"del",type:"button","aria-label":"Delete card: "+c.q,text:"×"});d.addEventListener("click",()=>{state.cards[k]=state.cards[k].filter(x=>x.id!==c.id);flipped=false;save();renderCards()});return el("div",{class:"row"},el("span",{class:"tx",style:"flex:1;padding:12px 4px",text:c.q}),d)});
+    box.append(mkSec("M","My cards",mine.length+" created by you",rows,S.c));
+  }
+}
+let lbCol=null,myId=null,lbRows=[],lbErr=false;
+function overall(){const subs={};let sum=0;SUBJ.forEach(s=>{const ids=idsOf(s.k),c=ids.filter(i=>state.done[i]).length,p=ids.length?Math.round(c/ids.length*100):0;subs[s.k]=p;sum+=p});return{pct:Math.round(sum/SUBJ.length),subs}}
+function pushBoard(){
+  const nm=(state.name||"").trim();if(!lbCol||!myId||!nm)return;const o=overall();
+  lbCol.doc(myId).set({name:nm.slice(0,30),pct:o.pct,subs:o.subs,ts:Date.now()}).then(()=>{if(lbErr){lbErr=false;renderBoard()}}).catch(()=>{lbErr=true;renderBoard()});
+}
+function renderBoard(){
+  const box=$("board");if(!box)return;box.replaceChildren();
+  const o=overall(),nm=(state.name||"").trim(),ab=["AI","DB","DW","SE","CN"];
+  const inp=el("input",{type:"text",maxlength:"30",placeholder:"Your name","aria-label":"Your name"});inp.value=state.name||"";
+  const sv=el("button",{type:"button",text:nm?"Update name":"Join"});
+  const doSave=()=>{const v=inp.value.trim();if(!v)return;state.name=v;save();pushBoard();renderBoard()};
+  sv.addEventListener("click",doSave);inp.addEventListener("keydown",e=>{if(e.key==="Enter")doSave()});
+  box.append(el("div",{class:"panel"},el("h2",{text:"Leaderboard"}),el("small",{text:"Overall = the average of your 5 subjects. Add your name to appear."}),el("div",{class:"add"},inp,sv)));
+  const rows=lbRows.filter(r=>r.id!==myId);
+  if(nm)rows.push({id:myId||"me",name:nm,pct:o.pct,subs:o.subs,me:1});
+  rows.sort((a,b)=>(b.pct||0)-(a.pct||0)||String(a.name).localeCompare(String(b.name)));
+  if(!rows.length)box.append(el("div",{class:"empty",text:"Enter your name above to join the board."}));
+  const list=el("div",{class:"lb"});
+  rows.forEach((r,i)=>{
+    const g=el("div",{class:"subs"});
+    SUBJ.forEach((s,j)=>{const v=(r.subs&&r.subs[s.k])||0;g.append(el("div",{title:s.n+": "+v+"%"},el("span",{text:ab[j]}),el("i",{},el("u",{style:"width:"+v+"%"}))))});
+    list.append(el("div",{class:"lbr"+(r.me?" me":"")},el("span",{class:"rk"+(i<3?" t":""),text:String(i+1)}),el("div",{class:"lbi"},el("b",{text:(r.name||"Student")+(r.me?" (you)":"")}),g),el("span",{class:"lbp",text:(r.pct||0)+"%"})));
+  });
+  box.append(list);
+  if(lbErr)box.append(el("div",{class:"empty",text:"Couldn’t sync with the shared board. Your own score is shown. Others can post once the page is shared with them as contributors."}));
+}
+const VIEWS=[["progress","Progress","<path d=\"M5 20v-6M12 20V6M19 20v-10\"/>"],["syllabus","Syllabus","<path d=\"M5 4h13v16H7a2 2 0 0 1-2-2z\"/><path d=\"M5 18a2 2 0 0 1 2-2h11\"/>"],["pyq","PYQs","<path d=\"M7 3h7l5 5v13H7z\"/><path d=\"M14 3v5h5M10 13h6M10 17h6\"/>"],["notes","Notes","<path d=\"M4 20l1-4L16 5l3 3L8 19z\"/><path d=\"M14 7l3 3\"/>"],["cards","Cards","<rect x=\"4\" y=\"8\" width=\"14\" height=\"12\" rx=\"2\"/><path d=\"M8 8V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v9\"/>"],["board","Board","<path d=\"M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z\"/><path d=\"M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3\"/>"]];
+function setView(v){VIEWS.forEach(x=>{$("v-"+x[0]).hidden=x[0]!==v;x[3].setAttribute("aria-current",x[0]===v?"page":"false")});if(v==="board")renderBoard();window.scrollTo({top:0,behavior:"smooth"})}
+VIEWS.forEach(x=>{const b=el("button",{type:"button",class:"dk","aria-label":x[1]});b.innerHTML="<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">"+x[2]+"</svg><span>"+x[1]+"</span>";b.addEventListener("click",()=>setView(x[0]));x.push(b);$("dock").append(b)});
+setView("progress");
+const tabs=$("tabs");
+SUBJ.forEach(s=>{
+  s.pct=el("small");s.tab=el("button",{class:"tab",type:"button",role:"tab"},el("span",{text:s.s}),s.pct);
+  s.tab.addEventListener("click",()=>{if(state.subj===s.k)return;state.subj=s.k;save();build();update()});
+  tabs.append(s.tab);
+});
+function lsGet(){try{return JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){return null}}
+function idbOpen(){return new Promise((res,rej)=>{try{const r=indexedDB.open("aisc",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
+async function idbGet(){try{const d=await idbOpen();return await new Promise(res=>{const q=d.transaction("kv").objectStore("kv").get(KEY);q.onsuccess=()=>res(q.result||null);q.onerror=()=>res(null)})}catch(e){return null}}
+async function idbSet(v){try{const d=await idbOpen();d.transaction("kv","readwrite").objectStore("kv").put(v,KEY)}catch(e){}}
+function persistLocal(){state.ts=Date.now();const j=JSON.stringify(state);let ok=false;try{localStorage.setItem(KEY,j);ok=true}catch(e){}idbSet(JSON.parse(j));return ok}
+function save(){
+  const ok=persistLocal();
+  $("saved").textContent=ok?"Saved on this device.":"Saved for this session only.";
+  clearTimeout(timer);timer=setTimeout(async()=>{
+    try{if(dbDoc){await dbDoc.set(JSON.parse(JSON.stringify(state)));if(ok)$("saved").textContent="Saved on this device and to your account."}}catch(e){}
+    pushBoard();
+  },300);
+}
+$("ex").addEventListener("change",e=>{state.exams[state.subj]=e.target.value;update();save()});
+let rt=null;
+$("reset").addEventListener("click",()=>{
+  const b=$("reset");
+  if(rt){clearTimeout(rt);rt=null;idsOf(state.subj).forEach(i=>delete state.done[i]);b.textContent="Reset this subject";update();save();return}
+  b.textContent="Tap again to confirm";rt=setTimeout(()=>{rt=null;b.textContent="Reset this subject"},3000);
+});
+{const s=lsGet();if(s&&s.done)state=norm(s)}
+build();update();
+idbGet().then(s=>{if(s&&s.done&&(s.ts||0)>state.ts){state=norm(s);build();update()}});
+(async()=>{
+  try{
+    if(!window.claude||!claude.use)return;
+    const [db,user]=await Promise.all([claude.use("db"),claude.use("user")]);
+    if(!db||!user)return;
+    const id=await user.id();if(!id)return;
+    dbDoc=db.collection("data/users/"+id).doc("progress");myId=id;lbCol=db.collection("leaderboard");lbCol.onSnapshot(sn=>{lbRows=sn.docs.map(d=>Object.assign({id:d.id},d.data()));lbErr=false;renderBoard()},()=>{lbErr=true;renderBoard()});
+    const snap=await dbDoc.get();
+    if(snap.exists){const d=snap.data()||{};if((d.ts||0)>=state.ts){state=norm(d);build();update()}else await dbDoc.set(JSON.parse(JSON.stringify(state)))}
+    else if(Object.keys(state.done).length||Object.keys(state.exams).length)await dbDoc.set(JSON.parse(JSON.stringify(state)));
+    pushBoard();renderBoard();
+  }catch(e){dbDoc=null}
+})();
+</script>
+</body>
+</html>

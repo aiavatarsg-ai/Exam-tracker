@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.env*.local
+Dockerfile
+.dockerignore
+README.md
+AI & Soft Computing Tracker.html
+.codex
+.cursor
+.gemini

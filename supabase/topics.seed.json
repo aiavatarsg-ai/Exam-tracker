@@ -1,0 +1,1604 @@
+[
+  {
+    "subject_id": "aisc",
+    "module": "Module I · Intro to AI & Soft Computing",
+    "title": "Definition of AI and history of AI",
+    "sort_order": 10
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module I · Intro to AI & Soft Computing",
+    "title": "Intelligent agents: agents and environments",
+    "sort_order": 11
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module I · Intro to AI & Soft Computing",
+    "title": "Rationality and nature of environment",
+    "sort_order": 12
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module I · Intro to AI & Soft Computing",
+    "title": "Structure of an agent and types of agents",
+    "sort_order": 13
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module I · Intro to AI & Soft Computing",
+    "title": "PEAS properties",
+    "sort_order": 14
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module I · Intro to AI & Soft Computing",
+    "title": "Introduction to soft computing",
+    "sort_order": 15
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module I · Intro to AI & Soft Computing",
+    "title": "Randomness, vagueness, approximation, uncertainty",
+    "sort_order": 16
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module I · Intro to AI & Soft Computing",
+    "title": "Soft computing vs hard computing",
+    "sort_order": 17
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module I · Intro to AI & Soft Computing",
+    "title": "Various types of soft computing techniques",
+    "sort_order": 18
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module I · Intro to AI & Soft Computing",
+    "title": "Applications of AI and applications of soft computing",
+    "sort_order": 19
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module I · Intro to AI & Soft Computing",
+    "title": "Self-learning: Case studies of intelligent agents in real-world systems (chatbots, recommendation systems, autonomous systems)",
+    "sort_order": 20
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module II · Problem Solving and Search",
+    "title": "Problem formulation",
+    "sort_order": 21
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module II · Problem Solving and Search",
+    "title": "Uninformed: Depth Limited Search, Depth First Iterative Deepening (DFID)",
+    "sort_order": 22
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module II · Problem Solving and Search",
+    "title": "Informed: Hill climbing search, A* search",
+    "sort_order": 23
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module II · Problem Solving and Search",
+    "title": "Constraint Satisfaction Problem solving",
+    "sort_order": 24
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module II · Problem Solving and Search",
+    "title": "Water jug problem",
+    "sort_order": 25
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module II · Problem Solving and Search",
+    "title": "Min-Max algorithm",
+    "sort_order": 26
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module II · Problem Solving and Search",
+    "title": "Alpha-Beta pruning",
+    "sort_order": 27
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module II · Problem Solving and Search",
+    "title": "Self-learning: Memory bound algorithms: SMA, SMA*",
+    "sort_order": 28
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module III · Knowledge, Reasoning & Planning",
+    "title": "Knowledge-based agents",
+    "sort_order": 29
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module III · Knowledge, Reasoning & Planning",
+    "title": "FOL: syntax and semantics",
+    "sort_order": 30
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module III · Knowledge, Reasoning & Planning",
+    "title": "Knowledge engineering in FOL",
+    "sort_order": 31
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module III · Knowledge, Reasoning & Planning",
+    "title": "Inference in FOL: unification, forward chaining, backward chaining, resolution",
+    "sort_order": 32
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module III · Knowledge, Reasoning & Planning",
+    "title": "Partial order planning",
+    "sort_order": 33
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module III · Knowledge, Reasoning & Planning",
+    "title": "Hierarchical planning",
+    "sort_order": 34
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module III · Knowledge, Reasoning & Planning",
+    "title": "Conditional planning",
+    "sort_order": 35
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module III · Knowledge, Reasoning & Planning",
+    "title": "Self-learning: Bayesian Belief Network; Types of planning",
+    "sort_order": 36
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Biological neural system",
+    "sort_order": 37
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Elements of artificial neural networks",
+    "sort_order": 38
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "McCulloch-Pitts neuron",
+    "sort_order": 39
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Activation functions: unipolar and bipolar",
+    "sort_order": 40
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Hebbian learning",
+    "sort_order": 41
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Perceptron",
+    "sort_order": 42
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Delta learning rule",
+    "sort_order": 43
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Competitive learning",
+    "sort_order": 44
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Single layer feed forward ANN",
+    "sort_order": 45
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Multilayer feed forward ANN",
+    "sort_order": 46
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Back propagation algorithm",
+    "sort_order": 47
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Kohonen Self Organizing Maps",
+    "sort_order": 48
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Learning Vector Quantization (LVQ)",
+    "sort_order": 49
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module IV · Artificial Neural Networks",
+    "title": "Self-learning: Feedback neural network; Recurrent neural network; Radial basis network",
+    "sort_order": 50
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module V · Associative Memory Networks",
+    "title": "Introduction to associative memory",
+    "sort_order": 51
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module V · Associative Memory Networks",
+    "title": "Auto associative and hetero associative memory networks",
+    "sort_order": 52
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module V · Associative Memory Networks",
+    "title": "Bidirectional Associative Memory (BAM)",
+    "sort_order": 53
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module V · Associative Memory Networks",
+    "title": "Hopfield network",
+    "sort_order": 54
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module V · Associative Memory Networks",
+    "title": "Self-learning: Learning rules used in associative memory networks (Hebbian, correlation learning)",
+    "sort_order": 55
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module VI · Fuzzy Systems",
+    "title": "Fuzzy set theory",
+    "sort_order": 56
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module VI · Fuzzy Systems",
+    "title": "Fuzzy set vs crisp set",
+    "sort_order": 57
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module VI · Fuzzy Systems",
+    "title": "Fuzzy relations",
+    "sort_order": 58
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module VI · Fuzzy Systems",
+    "title": "Membership functions: triangular, trapezoid, sigmoid, Gaussian",
+    "sort_order": 59
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module VI · Fuzzy Systems",
+    "title": "Fuzzy logic basics",
+    "sort_order": 60
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module VI · Fuzzy Systems",
+    "title": "Fuzzy rules and fuzzy reasoning",
+    "sort_order": 61
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module VI · Fuzzy Systems",
+    "title": "Fuzzification methods",
+    "sort_order": 62
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module VI · Fuzzy Systems",
+    "title": "Defuzzification: Centre of Gravity, Mean-of-Max, Smallest of Max, Largest of Max",
+    "sort_order": 63
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module VI · Fuzzy Systems",
+    "title": "Mamdani model for fuzzy controllers",
+    "sort_order": 64
+  },
+  {
+    "subject_id": "aisc",
+    "module": "Module VI · Fuzzy Systems",
+    "title": "Self-learning: Takagi-Sugeno model; ANFIS, CANFIS; Genetic algorithms",
+    "sort_order": 65
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 1 · Data, Databases & Basics",
+    "title": "Data, information and knowledge",
+    "sort_order": 10
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 1 · Data, Databases & Basics",
+    "title": "Need for organized data storage",
+    "sort_order": 11
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 1 · Data, Databases & Basics",
+    "title": "Examples: education, banking, healthcare, commerce, library, design, government services",
+    "sort_order": 12
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 1 · Data, Databases & Basics",
+    "title": "File system vs database system",
+    "sort_order": 13
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 1 · Data, Databases & Basics",
+    "title": "Definition and functions of a DBMS",
+    "sort_order": 14
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 1 · Data, Databases & Basics",
+    "title": "Advantages and limitations",
+    "sort_order": 15
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 1 · Data, Databases & Basics",
+    "title": "Users of database systems",
+    "sort_order": 16
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 1 · Data, Databases & Basics",
+    "title": "Real-world DBMS examples",
+    "sort_order": 17
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 1 · Data, Databases & Basics",
+    "title": "Self-learning: Data privacy laws and responsible data handling",
+    "sort_order": 18
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 2 · Models, Architecture & Relational Concepts",
+    "title": "Basic idea of database models",
+    "sort_order": 19
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 2 · Models, Architecture & Relational Concepts",
+    "title": "Hierarchical, network, relational and object-based models",
+    "sort_order": 20
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 2 · Models, Architecture & Relational Concepts",
+    "title": "Three-level database architecture",
+    "sort_order": 21
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 2 · Models, Architecture & Relational Concepts",
+    "title": "Data independence",
+    "sort_order": 22
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 2 · Models, Architecture & Relational Concepts",
+    "title": "Tables, rows, columns, records, fields",
+    "sort_order": 23
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 2 · Models, Architecture & Relational Concepts",
+    "title": "Domains and attributes",
+    "sort_order": 24
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 2 · Models, Architecture & Relational Concepts",
+    "title": "Primary key, foreign key, candidate key",
+    "sort_order": 25
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 2 · Models, Architecture & Relational Concepts",
+    "title": "Relationships between tables",
+    "sort_order": 26
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 2 · Models, Architecture & Relational Concepts",
+    "title": "Self-learning: Introduction to dashboards and reports",
+    "sort_order": 27
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 3 · Database Design & ER Model",
+    "title": "Need for database design",
+    "sort_order": 28
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 3 · Database Design & ER Model",
+    "title": "Entity, attribute, relationship",
+    "sort_order": 29
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 3 · Database Design & ER Model",
+    "title": "One-to-one, one-to-many, many-to-many relationships",
+    "sort_order": 30
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 3 · Database Design & ER Model",
+    "title": "Simple ER diagrams",
+    "sort_order": 31
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 3 · Database Design & ER Model",
+    "title": "Converting an ER model to tables",
+    "sort_order": 32
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 3 · Database Design & ER Model",
+    "title": "Self-learning: Databases used in mobile apps and websites",
+    "sort_order": 33
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 4 · SQL & Data Retrieval",
+    "title": "Meaning and role of SQL",
+    "sort_order": 34
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 4 · SQL & Data Retrieval",
+    "title": "DDL, DML, DCL, TCL",
+    "sort_order": 35
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 4 · SQL & Data Retrieval",
+    "title": "Creating databases and tables",
+    "sort_order": 36
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 4 · SQL & Data Retrieval",
+    "title": "Data types",
+    "sort_order": 37
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 4 · SQL & Data Retrieval",
+    "title": "INSERT, UPDATE, DELETE commands",
+    "sort_order": 38
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 4 · SQL & Data Retrieval",
+    "title": "SELECT statement",
+    "sort_order": 39
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 4 · SQL & Data Retrieval",
+    "title": "WHERE clause",
+    "sort_order": 40
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 4 · SQL & Data Retrieval",
+    "title": "ORDER BY",
+    "sort_order": 41
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 4 · SQL & Data Retrieval",
+    "title": "Filtering using AND, OR, NOT",
+    "sort_order": 42
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 4 · SQL & Data Retrieval",
+    "title": "Pattern matching using LIKE",
+    "sort_order": 43
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 4 · SQL & Data Retrieval",
+    "title": "Real-life query examples",
+    "sort_order": 44
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 4 · SQL & Data Retrieval",
+    "title": "Self-learning: Basics of NoSQL databases",
+    "sort_order": 45
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 5 · SQL Functions, Grouping & Joins",
+    "title": "COUNT, SUM, AVG, MIN, MAX",
+    "sort_order": 46
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 5 · SQL Functions, Grouping & Joins",
+    "title": "GROUP BY and HAVING",
+    "sort_order": 47
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 5 · SQL Functions, Grouping & Joins",
+    "title": "Simple database reports",
+    "sort_order": 48
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 5 · SQL Functions, Grouping & Joins",
+    "title": "Examples: marks, sales, attendance, survey, finance data",
+    "sort_order": 49
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 5 · SQL Functions, Grouping & Joins",
+    "title": "Need for multiple tables",
+    "sort_order": 50
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 5 · SQL Functions, Grouping & Joins",
+    "title": "Joins in simple terms: INNER JOIN and LEFT JOIN",
+    "sort_order": 51
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 5 · SQL Functions, Grouping & Joins",
+    "title": "Examples: student-course, customer-order, product-sales",
+    "sort_order": 52
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 5 · SQL Functions, Grouping & Joins",
+    "title": "Avoiding repetition",
+    "sort_order": 53
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 5 · SQL Functions, Grouping & Joins",
+    "title": "Self-learning: Normalization basics",
+    "sort_order": 54
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 6 · Transactions, Security & Backup",
+    "title": "Meaning of a transaction (ATM, online shopping, ticket booking examples)",
+    "sort_order": 55
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 6 · Transactions, Security & Backup",
+    "title": "ACID properties",
+    "sort_order": 56
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 6 · Transactions, Security & Backup",
+    "title": "COMMIT and ROLLBACK",
+    "sort_order": 57
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 6 · Transactions, Security & Backup",
+    "title": "Accuracy and consistency",
+    "sort_order": 58
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 6 · Transactions, Security & Backup",
+    "title": "Need for database security",
+    "sort_order": 59
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 6 · Transactions, Security & Backup",
+    "title": "User roles and access control",
+    "sort_order": 60
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 6 · Transactions, Security & Backup",
+    "title": "Password protection and authentication",
+    "sort_order": 61
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 6 · Transactions, Security & Backup",
+    "title": "Data privacy and ethical use",
+    "sort_order": 62
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 6 · Transactions, Security & Backup",
+    "title": "Backup and recovery basics",
+    "sort_order": 63
+  },
+  {
+    "subject_id": "dbs",
+    "module": "Module 6 · Transactions, Security & Backup",
+    "title": "Self-learning: Data privacy laws and responsible data handling",
+    "sort_order": 64
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "Introduction to data warehouse",
+    "sort_order": 10
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "Data warehouse architecture",
+    "sort_order": 11
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "Data warehouse vs data marts",
+    "sort_order": 12
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "E-R modeling vs dimensional modeling",
+    "sort_order": 13
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "Star schema",
+    "sort_order": 14
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "Snowflake schema",
+    "sort_order": 15
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "Factless fact table",
+    "sort_order": 16
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "Fact constellation schema",
+    "sort_order": 17
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "Updates to the dimension tables",
+    "sort_order": 18
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "Major steps in the ETL process",
+    "sort_order": 19
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "OLTP vs OLAP",
+    "sort_order": 20
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "OLAP operations: slice, dice, roll-up, drill-down, pivot",
+    "sort_order": 21
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module I · Introduction to Data Warehouse",
+    "title": "Self-learning: Relating cloud computing with data warehousing; Real-time ETL; Introduction to Big Data",
+    "sort_order": 22
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Data mining task primitives",
+    "sort_order": 23
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Data mining architecture",
+    "sort_order": 24
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "KDD process",
+    "sort_order": 25
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Issues in data mining",
+    "sort_order": 26
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Types of attributes",
+    "sort_order": 27
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Statistical description of data",
+    "sort_order": 28
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Data visualization",
+    "sort_order": 29
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Descriptive data summarization",
+    "sort_order": 30
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Cleaning",
+    "sort_order": 31
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Integration and transformation",
+    "sort_order": 32
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Data reduction",
+    "sort_order": 33
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Data discretization and concept hierarchy generation",
+    "sort_order": 34
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Applications of data mining",
+    "sort_order": 35
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module II · Data Mining & Preprocessing",
+    "title": "Self-learning: Data cleaning and data normalization methods",
+    "sort_order": 36
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module III · Classification",
+    "title": "Basic concepts of classification",
+    "sort_order": 37
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module III · Classification",
+    "title": "ID3 algorithm",
+    "sort_order": 38
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module III · Classification",
+    "title": "Naive Bayesian classification",
+    "sort_order": 39
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module III · Classification",
+    "title": "Confusion matrix, precision, recall, F1 score, specificity",
+    "sort_order": 40
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module III · Classification",
+    "title": "AUC-ROC curve",
+    "sort_order": 41
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module III · Classification",
+    "title": "Holdout and random subsampling",
+    "sort_order": 42
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module III · Classification",
+    "title": "Cross validation",
+    "sort_order": 43
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module III · Classification",
+    "title": "Bootstrap",
+    "sort_order": 44
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module III · Classification",
+    "title": "Self-learning: Ensemble models",
+    "sort_order": 45
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module IV · Clustering",
+    "title": "Types of data in cluster analysis",
+    "sort_order": 46
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module IV · Clustering",
+    "title": "Partitioning methods: k-Means, k-Medoids",
+    "sort_order": 47
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module IV · Clustering",
+    "title": "Hierarchical methods: agglomerative, divisive",
+    "sort_order": 48
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module IV · Clustering",
+    "title": "Density-based clustering: DBSCAN",
+    "sort_order": 49
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module IV · Clustering",
+    "title": "Self-learning: Advanced clustering algorithms: BIRCH, CLIQUE",
+    "sort_order": 50
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module V · Rule Mining",
+    "title": "Market basket analysis",
+    "sort_order": 51
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module V · Rule Mining",
+    "title": "Frequent itemsets and association rules",
+    "sort_order": 52
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module V · Rule Mining",
+    "title": "Apriori algorithm",
+    "sort_order": 53
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module V · Rule Mining",
+    "title": "Improving the efficiency of Apriori",
+    "sort_order": 54
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module V · Rule Mining",
+    "title": "FP-Tree and FP-Growth algorithm",
+    "sort_order": 55
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module V · Rule Mining",
+    "title": "Introduction to mining multilevel association rules",
+    "sort_order": 56
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module V · Rule Mining",
+    "title": "Introduction to mining multidimensional association rules",
+    "sort_order": 57
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module V · Rule Mining",
+    "title": "Self-learning: Constraint-based mining",
+    "sort_order": 58
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module VI · Types of Mining",
+    "title": "Descriptive and predictive mining",
+    "sort_order": 59
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module VI · Types of Mining",
+    "title": "Web mining: web content, web structure, web usage",
+    "sort_order": 60
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module VI · Types of Mining",
+    "title": "Introduction to graph mining",
+    "sort_order": 61
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module VI · Types of Mining",
+    "title": "Introduction to text mining",
+    "sort_order": 62
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module VI · Types of Mining",
+    "title": "Introduction to social media mining",
+    "sort_order": 63
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module VI · Types of Mining",
+    "title": "Mining time series data",
+    "sort_order": 64
+  },
+  {
+    "subject_id": "dwm",
+    "module": "Module VI · Types of Mining",
+    "title": "Self-learning: PageRank; HITS algorithm",
+    "sort_order": 65
+  },
+  {
+    "subject_id": "se",
+    "module": "Module I · Software Engineering & Process Models",
+    "title": "Nature of software",
+    "sort_order": 10
+  },
+  {
+    "subject_id": "se",
+    "module": "Module I · Software Engineering & Process Models",
+    "title": "Software engineering",
+    "sort_order": 11
+  },
+  {
+    "subject_id": "se",
+    "module": "Module I · Software Engineering & Process Models",
+    "title": "Software process",
+    "sort_order": 12
+  },
+  {
+    "subject_id": "se",
+    "module": "Module I · Software Engineering & Process Models",
+    "title": "Capability Maturity Model (CMM)",
+    "sort_order": 13
+  },
+  {
+    "subject_id": "se",
+    "module": "Module I · Software Engineering & Process Models",
+    "title": "Prescriptive: Waterfall, Incremental",
+    "sort_order": 14
+  },
+  {
+    "subject_id": "se",
+    "module": "Module I · Software Engineering & Process Models",
+    "title": "Evolutionary: RAD, Spiral",
+    "sort_order": 15
+  },
+  {
+    "subject_id": "se",
+    "module": "Module I · Software Engineering & Process Models",
+    "title": "Agile: Extreme Programming (XP), Scrum, Kanban",
+    "sort_order": 16
+  },
+  {
+    "subject_id": "se",
+    "module": "Module I · Software Engineering & Process Models",
+    "title": "Introduction to AI/ML concepts in software engineering",
+    "sort_order": 17
+  },
+  {
+    "subject_id": "se",
+    "module": "Module I · Software Engineering & Process Models",
+    "title": "Advanced trends in software engineering",
+    "sort_order": 18
+  },
+  {
+    "subject_id": "se",
+    "module": "Module I · Software Engineering & Process Models",
+    "title": "Self-learning: Applications of the Agile approach (to-do list for small projects); Case studies on software process models",
+    "sort_order": 19
+  },
+  {
+    "subject_id": "se",
+    "module": "Module II · Requirements Analysis & Modeling",
+    "title": "Requirement engineering",
+    "sort_order": 20
+  },
+  {
+    "subject_id": "se",
+    "module": "Module II · Requirements Analysis & Modeling",
+    "title": "Requirement modeling",
+    "sort_order": 21
+  },
+  {
+    "subject_id": "se",
+    "module": "Module II · Requirements Analysis & Modeling",
+    "title": "Scenario-based model: use case and activity diagram",
+    "sort_order": 22
+  },
+  {
+    "subject_id": "se",
+    "module": "Module II · Requirements Analysis & Modeling",
+    "title": "Software Requirement Specification (SRS) document format (IEEE)",
+    "sort_order": 23
+  },
+  {
+    "subject_id": "se",
+    "module": "Module II · Requirements Analysis & Modeling",
+    "title": "Data flow diagram",
+    "sort_order": 24
+  },
+  {
+    "subject_id": "se",
+    "module": "Module II · Requirements Analysis & Modeling",
+    "title": "Self-learning: More examples on scenario-based models and SRS preparation",
+    "sort_order": 25
+  },
+  {
+    "subject_id": "se",
+    "module": "Module III · Software Estimation Metrics",
+    "title": "Software metrics",
+    "sort_order": 26
+  },
+  {
+    "subject_id": "se",
+    "module": "Module III · Software Estimation Metrics",
+    "title": "Software project estimation: LOC, FP, COCOMO",
+    "sort_order": 27
+  },
+  {
+    "subject_id": "se",
+    "module": "Module III · Software Estimation Metrics",
+    "title": "Project scheduling using Gantt and PERT charts",
+    "sort_order": 28
+  },
+  {
+    "subject_id": "se",
+    "module": "Module III · Software Estimation Metrics",
+    "title": "Self-learning: Project management case studies (e.g. disaster management)",
+    "sort_order": 29
+  },
+  {
+    "subject_id": "se",
+    "module": "Module IV · Software Design",
+    "title": "Design principles and concepts",
+    "sort_order": 30
+  },
+  {
+    "subject_id": "se",
+    "module": "Module IV · Software Design",
+    "title": "Effective modular design",
+    "sort_order": 31
+  },
+  {
+    "subject_id": "se",
+    "module": "Module IV · Software Design",
+    "title": "Cohesion and coupling",
+    "sort_order": 32
+  },
+  {
+    "subject_id": "se",
+    "module": "Module IV · Software Design",
+    "title": "Architectural design",
+    "sort_order": 33
+  },
+  {
+    "subject_id": "se",
+    "module": "Module IV · Software Design",
+    "title": "UML diagrams",
+    "sort_order": 34
+  },
+  {
+    "subject_id": "se",
+    "module": "Module IV · Software Design",
+    "title": "Self-learning: Case studies on UML diagrams for more real-time applications",
+    "sort_order": 35
+  },
+  {
+    "subject_id": "se",
+    "module": "Module V · Software Testing",
+    "title": "Unit testing",
+    "sort_order": 36
+  },
+  {
+    "subject_id": "se",
+    "module": "Module V · Software Testing",
+    "title": "Integration testing",
+    "sort_order": 37
+  },
+  {
+    "subject_id": "se",
+    "module": "Module V · Software Testing",
+    "title": "Validation testing",
+    "sort_order": 38
+  },
+  {
+    "subject_id": "se",
+    "module": "Module V · Software Testing",
+    "title": "System testing",
+    "sort_order": 39
+  },
+  {
+    "subject_id": "se",
+    "module": "Module V · Software Testing",
+    "title": "Testing techniques",
+    "sort_order": 40
+  },
+  {
+    "subject_id": "se",
+    "module": "Module V · Software Testing",
+    "title": "Basis path testing",
+    "sort_order": 41
+  },
+  {
+    "subject_id": "se",
+    "module": "Module V · Software Testing",
+    "title": "Control structure testing",
+    "sort_order": 42
+  },
+  {
+    "subject_id": "se",
+    "module": "Module V · Software Testing",
+    "title": "Graph-based testing",
+    "sort_order": 43
+  },
+  {
+    "subject_id": "se",
+    "module": "Module V · Software Testing",
+    "title": "Static testing",
+    "sort_order": 44
+  },
+  {
+    "subject_id": "se",
+    "module": "Module V · Software Testing",
+    "title": "Equivalence partitioning",
+    "sort_order": 45
+  },
+  {
+    "subject_id": "se",
+    "module": "Module V · Software Testing",
+    "title": "Boundary value analysis",
+    "sort_order": 46
+  },
+  {
+    "subject_id": "se",
+    "module": "Module V · Software Testing",
+    "title": "Self-learning: Preparing test cases for real-time applications using the V-model and use case diagrams",
+    "sort_order": 47
+  },
+  {
+    "subject_id": "se",
+    "module": "Module VI · SCM, Quality & Maintenance",
+    "title": "Risk analysis and management: mitigation, monitoring and management plan (RMMM)",
+    "sort_order": 48
+  },
+  {
+    "subject_id": "se",
+    "module": "Module VI · SCM, Quality & Maintenance",
+    "title": "Quality concepts and software quality assurance metrics",
+    "sort_order": 49
+  },
+  {
+    "subject_id": "se",
+    "module": "Module VI · SCM, Quality & Maintenance",
+    "title": "Formal technical reviews",
+    "sort_order": 50
+  },
+  {
+    "subject_id": "se",
+    "module": "Module VI · SCM, Quality & Maintenance",
+    "title": "Software reliability",
+    "sort_order": 51
+  },
+  {
+    "subject_id": "se",
+    "module": "Module VI · SCM, Quality & Maintenance",
+    "title": "Software Configuration Management (SCM)",
+    "sort_order": 52
+  },
+  {
+    "subject_id": "se",
+    "module": "Module VI · SCM, Quality & Maintenance",
+    "title": "Version control and change control",
+    "sort_order": 53
+  },
+  {
+    "subject_id": "se",
+    "module": "Module VI · SCM, Quality & Maintenance",
+    "title": "Types of software maintenance",
+    "sort_order": 54
+  },
+  {
+    "subject_id": "se",
+    "module": "Module VI · SCM, Quality & Maintenance",
+    "title": "Re-engineering",
+    "sort_order": 55
+  },
+  {
+    "subject_id": "se",
+    "module": "Module VI · SCM, Quality & Maintenance",
+    "title": "Reverse engineering",
+    "sort_order": 56
+  },
+  {
+    "subject_id": "se",
+    "module": "Module VI · SCM, Quality & Maintenance",
+    "title": "Self-learning: Software engineering with traditional vs AI/ML approaches",
+    "sort_order": 57
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module I · Fundamentals of Computer Networks",
+    "title": "LAN, MAN, WAN, wireless networks",
+    "sort_order": 10
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module I · Fundamentals of Computer Networks",
+    "title": "Network software and protocols",
+    "sort_order": 11
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module I · Fundamentals of Computer Networks",
+    "title": "Design issues for the network layers",
+    "sort_order": 12
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module I · Fundamentals of Computer Networks",
+    "title": "OSI reference model and TCP/IP model",
+    "sort_order": 13
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module I · Fundamentals of Computer Networks",
+    "title": "Network topologies",
+    "sort_order": 14
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module I · Fundamentals of Computer Networks",
+    "title": "Types of transmission medium",
+    "sort_order": 15
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module I · Fundamentals of Computer Networks",
+    "title": "Client-Server and Peer-to-Peer architectures",
+    "sort_order": 16
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module I · Fundamentals of Computer Networks",
+    "title": "Bridge, Switch, Router, Gateway, Access Point",
+    "sort_order": 17
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module I · Fundamentals of Computer Networks",
+    "title": "Self-learning: Encodings; Frequency Hopping (FHSS) and Direct Sequence Spread Spectrum (DSSS)",
+    "sort_order": 18
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module II · Data Link Layer & MAC",
+    "title": "Introduction and functions",
+    "sort_order": 19
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module II · Data Link Layer & MAC",
+    "title": "Services to the network layer",
+    "sort_order": 20
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module II · Data Link Layer & MAC",
+    "title": "Framing",
+    "sort_order": 21
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module II · Data Link Layer & MAC",
+    "title": "Error detection and correction: parity bits, checksum, Hamming codes, CRC",
+    "sort_order": 22
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module II · Data Link Layer & MAC",
+    "title": "Unrestricted simplex, Stop and Wait, Sliding Window protocols",
+    "sort_order": 23
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module II · Data Link Layer & MAC",
+    "title": "PPP and HDLC",
+    "sort_order": 24
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module II · Data Link Layer & MAC",
+    "title": "Pure and Slotted ALOHA",
+    "sort_order": 25
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module II · Data Link Layer & MAC",
+    "title": "CSMA, CSMA/CD, CSMA/CA",
+    "sort_order": 26
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module II · Data Link Layer & MAC",
+    "title": "IEEE 802.3 and IEEE 802.11",
+    "sort_order": 27
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module II · Data Link Layer & MAC",
+    "title": "Self-learning: Demonstration of DLL protocols on a simulator",
+    "sort_order": 28
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module III · Network Layer & Routing",
+    "title": "Introduction, network layer protocols, routing concepts",
+    "sort_order": 29
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module III · Network Layer & Routing",
+    "title": "IPv4 and IPv6 addressing",
+    "sort_order": 30
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module III · Network Layer & Routing",
+    "title": "Subnetting and supernetting",
+    "sort_order": 31
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module III · Network Layer & Routing",
+    "title": "Static (non-adaptive) routing algorithms",
+    "sort_order": 32
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module III · Network Layer & Routing",
+    "title": "Dynamic (adaptive) routing algorithms",
+    "sort_order": 33
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module III · Network Layer & Routing",
+    "title": "Internet routing protocols",
+    "sort_order": 34
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module III · Network Layer & Routing",
+    "title": "Congestion control and Quality of Service (QoS)",
+    "sort_order": 35
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module III · Network Layer & Routing",
+    "title": "Self-learning: QoS mechanisms and parameters",
+    "sort_order": 36
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module IV · Transport Layer Protocols",
+    "title": "Transport service primitives and Berkeley sockets",
+    "sort_order": 37
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module IV · Transport Layer Protocols",
+    "title": "TCP: characteristics, header structure, connection management (handshake), timers",
+    "sort_order": 38
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module IV · Transport Layer Protocols",
+    "title": "UDP: characteristics, header structure, applications",
+    "sort_order": 39
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module IV · Transport Layer Protocols",
+    "title": "TCP flow control (sliding window)",
+    "sort_order": 40
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module IV · Transport Layer Protocols",
+    "title": "TCP congestion control: slow start, AIMD",
+    "sort_order": 41
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module IV · Transport Layer Protocols",
+    "title": "Congestion avoidance: DECbit, RED",
+    "sort_order": 42
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module IV · Transport Layer Protocols",
+    "title": "SCTP and quality of service",
+    "sort_order": 43
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module IV · Transport Layer Protocols",
+    "title": "Self-learning: Transport service primitives and sockets programming",
+    "sort_order": 44
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module V · Application Layer & Services",
+    "title": "Application layer paradigms",
+    "sort_order": 45
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module V · Application Layer & Services",
+    "title": "Client-Server paradigm and application programming interface",
+    "sort_order": 46
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module V · Application Layer & Services",
+    "title": "World Wide Web and HTTP",
+    "sort_order": 47
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module V · Application Layer & Services",
+    "title": "FTP",
+    "sort_order": 48
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module V · Application Layer & Services",
+    "title": "TELNET",
+    "sort_order": 49
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module V · Application Layer & Services",
+    "title": "Secure Shell (SSH)",
+    "sort_order": 50
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module V · Application Layer & Services",
+    "title": "Domain Name System (DNS)",
+    "sort_order": 51
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module V · Application Layer & Services",
+    "title": "Self-learning: SFTP and SCP; SMTP, POP3 and IMAP",
+    "sort_order": 52
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module VI · Emerging Tech & Security",
+    "title": "Introduction, header and working",
+    "sort_order": 53
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module VI · Emerging Tech & Security",
+    "title": "Advantages and disadvantages",
+    "sort_order": 54
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module VI · Emerging Tech & Security",
+    "title": "5G spectrum landscape and requirements",
+    "sort_order": 55
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module VI · Emerging Tech & Security",
+    "title": "Spectrum access modes and sharing scenarios",
+    "sort_order": 56
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module VI · Emerging Tech & Security",
+    "title": "5G spectrum technologies",
+    "sort_order": 57
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module VI · Emerging Tech & Security",
+    "title": "5G architecture",
+    "sort_order": 58
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module VI · Emerging Tech & Security",
+    "title": "Introduction and need to study cyber security",
+    "sort_order": 59
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module VI · Emerging Tech & Security",
+    "title": "Cybercrime: definition and types",
+    "sort_order": 60
+  },
+  {
+    "subject_id": "cn",
+    "module": "Module VI · Emerging Tech & Security",
+    "title": "Self-learning: Cyber-attacks, vulnerabilities and precautions",
+    "sort_order": 61
+  }
+]

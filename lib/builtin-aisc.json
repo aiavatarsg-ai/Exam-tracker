@@ -1,0 +1,672 @@
+{
+  "MODS": [
+    [
+      "m1",
+      "Module I",
+      "Intro to AI & Soft Computing"
+    ],
+    [
+      "m2",
+      "Module II",
+      "Problem Solving & Search"
+    ],
+    [
+      "m3",
+      "Module III",
+      "Knowledge, Reasoning & Planning"
+    ],
+    [
+      "m4",
+      "Module IV",
+      "Artificial Neural Networks"
+    ],
+    [
+      "m5",
+      "Module V",
+      "Associative Memory"
+    ],
+    [
+      "m6",
+      "Module VI",
+      "Fuzzy Systems"
+    ]
+  ],
+  "BUILT": {
+    "m1": [
+      [
+        "Define Artificial Intelligence.",
+        "The study of intelligent agents: systems that perceive their environment and act to achieve goals."
+      ],
+      [
+        "Four views of AI (Russell & Norvig)?",
+        "Thinking humanly, acting humanly, thinking rationally, acting rationally."
+      ],
+      [
+        "Turing test?",
+        "A machine passes if a human interrogator can’t tell its written answers from a human’s."
+      ],
+      [
+        "Where was AI born?",
+        "The 1956 Dartmouth workshop, where John McCarthy coined the term ‘Artificial Intelligence’."
+      ],
+      [
+        "What is an agent?",
+        "Anything that perceives its environment through sensors and acts on it through actuators."
+      ],
+      [
+        "Percept vs percept sequence?",
+        "Percept: input at one instant. Percept sequence: the complete history of percepts so far."
+      ],
+      [
+        "Agent function vs agent program?",
+        "The function maps percept sequences to actions (abstract); the program is its concrete implementation."
+      ],
+      [
+        "What is a rational agent?",
+        "One that picks the action expected to maximise its performance measure, given its percepts and knowledge."
+      ],
+      [
+        "Rationality depends on what four things?",
+        "Performance measure, prior knowledge, available actions, and the percept sequence so far."
+      ],
+      [
+        "Rational vs omniscient?",
+        "Omniscient knows actual outcomes; rational maximises expected performance. Rational isn’t perfect."
+      ],
+      [
+        "What does PEAS stand for?",
+        "Performance measure, Environment, Actuators, Sensors."
+      ],
+      [
+        "PEAS for an online English tutor?",
+        "P: student’s score gain. E: students, exercises, internet. A: exercises, feedback, corrections. S: typed or spoken answers."
+      ],
+      [
+        "PEAS for a self-driving car?",
+        "P: safe, fast, legal, comfortable. E: roads, traffic, pedestrians. A: steering, brake, accelerator. S: cameras, GPS, lidar, speedometer."
+      ],
+      [
+        "Fully vs partially observable?",
+        "Fully: sensors give the complete state (chess). Partially: noisy or incomplete sensing (poker, driving)."
+      ],
+      [
+        "Deterministic vs stochastic?",
+        "Deterministic: next state fully set by state and action. Stochastic: includes randomness."
+      ],
+      [
+        "Episodic vs sequential?",
+        "Episodic: each decision is independent (image classification). Sequential: choices affect the future (chess)."
+      ],
+      [
+        "Static, dynamic, discrete, continuous?",
+        "Static: world doesn’t change while thinking. Discrete: finite states and actions; continuous: infinite."
+      ],
+      [
+        "Simple reflex agent?",
+        "Acts on the current percept using condition-action rules, with no memory."
+      ],
+      [
+        "Model-based reflex agent?",
+        "Keeps an internal model of the world, so it can handle partially observable environments."
+      ],
+      [
+        "Goal-based vs utility-based agent?",
+        "Goal-based picks actions that reach a goal; utility-based maximises a utility function to weigh trade-offs."
+      ],
+      [
+        "What is soft computing?",
+        "Techniques tolerant of imprecision (fuzzy logic, neural networks, genetic algorithms) giving approximate, low-cost solutions."
+      ],
+      [
+        "Randomness, vagueness, approximation, uncertainty?",
+        "Randomness: chance outcomes. Vagueness: imprecise terms like ‘tall’. Approximation: close-enough answers. Uncertainty: incomplete information."
+      ],
+      [
+        "Soft vs hard computing?",
+        "Hard: precise, exact, crisp logic. Soft: tolerant of imprecision, approximate, adaptive."
+      ],
+      [
+        "Applications of AI and soft computing?",
+        "AI: chatbots, recommenders, autonomous vehicles. Soft computing: fuzzy washing machines, face recognition, GA scheduling."
+      ]
+    ],
+    "m2": [
+      [
+        "Five parts of a problem formulation?",
+        "Initial state, actions, transition model, goal test, path cost."
+      ],
+      [
+        "Formulate the 8-puzzle.",
+        "State: tile positions. Actions: move blank L/R/U/D. Goal: tiles in order. Cost: 1 per move."
+      ],
+      [
+        "Formulate the TSP.",
+        "State: partial tour. Action: go to an unvisited city. Goal: all visited, back at start. Cost: total distance."
+      ],
+      [
+        "Formulate 4-colour map colouring.",
+        "State: colours assigned so far. Action: colour a region. Goal: all coloured, no neighbours alike."
+      ],
+      [
+        "Uninformed vs informed search?",
+        "Uninformed uses only the problem definition (BFS, DFS). Informed uses a heuristic h(n) (A*, greedy)."
+      ],
+      [
+        "Depth-limited search (DLS)?",
+        "DFS with depth limit ℓ. Avoids infinite paths but is incomplete if the goal is deeper. Time O(b^ℓ), space O(bℓ)."
+      ],
+      [
+        "Iterative deepening (DFID)?",
+        "Runs DLS with limits 0, 1, 2… until the goal is found. Complete, optimal for unit costs, space O(bd)."
+      ],
+      [
+        "Why is DFID’s repeated work cheap?",
+        "Most nodes sit at the deepest level, so regenerating upper levels adds little."
+      ],
+      [
+        "BFS vs DFS properties?",
+        "BFS: complete, optimal (equal costs), O(b^d) space. DFS: not complete or optimal, O(bm) space."
+      ],
+      [
+        "What is a heuristic function?",
+        "h(n) estimates the cost from n to the goal, e.g. misplaced tiles or Manhattan distance."
+      ],
+      [
+        "Hill climbing algorithm?",
+        "Repeatedly move to the best neighbour; stop when none is better. Greedy local search with no memory."
+      ],
+      [
+        "Three problems of hill climbing?",
+        "Local maxima, plateaus, and ridges."
+      ],
+      [
+        "How to fix hill climbing’s problems?",
+        "Random restarts, sideways moves, stochastic moves, or simulated annealing."
+      ],
+      [
+        "A* evaluation function?",
+        "f(n) = g(n) + h(n): cost so far plus estimated cost to the goal."
+      ],
+      [
+        "Admissible heuristic?",
+        "One that never overestimates the true cost: h(n) ≤ h*(n). Makes A* tree search optimal."
+      ],
+      [
+        "Consistent (monotone) heuristic?",
+        "h(n) ≤ c(n,n′) + h(n′). Implies admissible; f never decreases along a path."
+      ],
+      [
+        "A* properties?",
+        "Complete, optimal with an admissible heuristic, but exponential time and memory."
+      ],
+      [
+        "Greedy best-first vs A*?",
+        "Greedy uses f = h only (fast, not optimal). A* uses g + h (optimal if admissible)."
+      ],
+      [
+        "What is a CSP?",
+        "Variables, domains, and constraints; a solution assigns values satisfying all constraints."
+      ],
+      [
+        "CSP search heuristics?",
+        "MRV (fewest legal values), degree heuristic, least-constraining value, plus forward checking."
+      ],
+      [
+        "Water jug: fill 4-gal to hold exactly 2 (4 and 3 gal)?",
+        "(4,0)→(1,3)→(1,0)→(0,1)→(4,1)→(2,3). Goal: 2 in the 4-gallon jug."
+      ],
+      [
+        "Zero-sum game?",
+        "One player’s gain is exactly the other’s loss (chess, tic-tac-toe)."
+      ],
+      [
+        "Min-Max algorithm?",
+        "MAX takes the highest child value, MIN the lowest, propagated up from leaves. Time O(b^m)."
+      ],
+      [
+        "Alpha-beta pruning?",
+        "Min-Max with α (best for MAX) and β (best for MIN); prune when α ≥ β. Same result, fewer nodes."
+      ],
+      [
+        "SMA* (memory-bounded A*)?",
+        "A* that, when memory is full, drops the worst (highest-f) leaf and backs its value up to its parent."
+      ]
+    ],
+    "m3": [
+      [
+        "Knowledge-based agent?",
+        "An agent with a knowledge base, a TELL/ASK interface, and an inference engine to derive new facts."
+      ],
+      [
+        "Propositional logic vs FOL?",
+        "FOL adds objects, predicates, functions and quantifiers, so it is far more expressive."
+      ],
+      [
+        "Elements of FOL syntax?",
+        "Constants, variables, predicates, functions, connectives, equality, quantifiers ∀ and ∃."
+      ],
+      [
+        "Usual connective with ∀ and with ∃?",
+        "∀ pairs with →; ∃ pairs with ∧."
+      ],
+      [
+        "FOL: Every child loves Santa.",
+        "∀x Child(x) → Loves(x, Santa)"
+      ],
+      [
+        "FOL: Some birds cannot fly.",
+        "∃x Bird(x) ∧ ¬Fly(x)"
+      ],
+      [
+        "FOL: Whoever can read is literate.",
+        "∀x CanRead(x) → Literate(x)"
+      ],
+      [
+        "FOL: Anything anyone eats and is not killed by is food.",
+        "∀x ∀y (Eats(x,y) ∧ ¬KilledBy(x,y)) → Food(y)"
+      ],
+      [
+        "FOL: Every tree in which an aquatic bird sleeps is beside some lake.",
+        "∀t [Tree(t) ∧ ∃b (AquaticBird(b) ∧ SleepsIn(b,t))] → ∃l (Lake(l) ∧ Beside(t,l))"
+      ],
+      [
+        "Unification?",
+        "Finding a substitution that makes two expressions identical: UNIFY(Knows(John,x), Knows(y,Mary)) = {y/John, x/Mary}."
+      ],
+      [
+        "MGU and occur check?",
+        "MGU is the least restrictive unifier. Occur check blocks binding x to a term containing x, like f(x)."
+      ],
+      [
+        "Forward chaining?",
+        "Data-driven: start with facts, fire rules whose premises hold, until the goal appears."
+      ],
+      [
+        "Backward chaining?",
+        "Goal-driven: find rules concluding the goal and recursively prove their premises (like Prolog)."
+      ],
+      [
+        "Forward vs backward chaining?",
+        "Forward may derive irrelevant facts; backward stays focused on the goal."
+      ],
+      [
+        "Definite (Horn) clause?",
+        "A clause with exactly one positive literal: (P1 ∧ … ∧ Pn) → Q."
+      ],
+      [
+        "Resolution rule?",
+        "From (A ∨ B) and (¬B ∨ C), infer (A ∨ C)."
+      ],
+      [
+        "Resolution refutation steps?",
+        "Convert KB to clauses, add the negated goal, resolve repeatedly, and look for the empty clause."
+      ],
+      [
+        "Steps to convert FOL to clause form?",
+        "Remove →/↔, push ¬ inward, standardise variables, Skolemise, drop ∀, distribute ∨ over ∧."
+      ],
+      [
+        "Skolemisation?",
+        "Replace ∃ variables with Skolem constants/functions: ∀x ∃y Loves(x,y) becomes Loves(x, F(x))."
+      ],
+      [
+        "CNF of A → (B ↔ C)?",
+        "(¬A ∨ ¬B ∨ C) ∧ (¬A ∨ B ∨ ¬C)"
+      ],
+      [
+        "Knowledge engineering steps in FOL?",
+        "Identify the task, gather knowledge, choose vocabulary, encode rules and facts, query, debug."
+      ],
+      [
+        "STRIPS action schema?",
+        "Action(name, PRECOND: what must hold, EFFECT: add and delete lists)."
+      ],
+      [
+        "Partial-order planning?",
+        "Plans with only necessary ordering; parts: actions, ordering constraints, causal links, open preconditions."
+      ],
+      [
+        "Causal link and threat in POP?",
+        "A causal link A→p→B says A provides p for B. A threat could delete p in between; fix by promotion or demotion."
+      ],
+      [
+        "Hierarchical planning?",
+        "Refines high-level actions into primitive steps using a library of decompositions (HTN)."
+      ],
+      [
+        "Conditional planning?",
+        "Plans with sensing and if-then branches to handle uncertainty."
+      ],
+      [
+        "Types of planning?",
+        "Classical, partial-order, hierarchical, conditional (contingent), probabilistic, reactive."
+      ],
+      [
+        "Bayesian belief network?",
+        "A DAG of random variables; each node has a CPT given its parents."
+      ],
+      [
+        "BBN joint probability and CPT size?",
+        "P(x1…xn) = Π P(xi | parents). A Boolean node with k parents needs 2^k values."
+      ],
+      [
+        "Inferences from a BBN?",
+        "Causal, diagnostic, intercausal (explaining away) and mixed."
+      ]
+    ],
+    "m4": [
+      [
+        "Parts of a biological neuron?",
+        "Dendrites receive, soma processes, axon transmits, synapse links (strength = weight)."
+      ],
+      [
+        "Elements of an ANN?",
+        "Neurons, weighted connections, summing junction, bias, activation function, learning rule."
+      ],
+      [
+        "Net input formula?",
+        "y_in = b + Σ xi·wi"
+      ],
+      [
+        "McCulloch-Pitts neuron?",
+        "Binary threshold unit with fixed weights: fires if Σ wi·xi ≥ θ, else 0."
+      ],
+      [
+        "M-P neuron for AND and OR?",
+        "AND: w = (1,1), θ = 2. OR: w = (1,1), θ = 1."
+      ],
+      [
+        "M-P neuron for x1 AND NOT x2?",
+        "w1 = 1, w2 = −1, θ = 1."
+      ],
+      [
+        "M-P network for XOR?",
+        "Two layers: z1 = x1 ANDNOT x2, z2 = x2 ANDNOT x1, y = z1 OR z2."
+      ],
+      [
+        "Activation functions?",
+        "Binary/bipolar step, binary/bipolar sigmoid, tanh, ReLU, linear."
+      ],
+      [
+        "Unipolar (binary) sigmoid?",
+        "f(x) = 1/(1+e^(−λx)), range (0,1); f′ = λ f (1 − f)."
+      ],
+      [
+        "Bipolar sigmoid?",
+        "f(x) = (1−e^(−λx))/(1+e^(−λx)), range (−1,1); f′ = (λ/2)(1+f)(1−f)."
+      ],
+      [
+        "Unipolar vs bipolar output?",
+        "Unipolar: 0 or 1 (or 0 to 1). Bipolar: −1 or +1 (or −1 to 1)."
+      ],
+      [
+        "Supervised vs unsupervised learning?",
+        "Supervised uses targets and error (perceptron, backprop). Unsupervised finds structure alone (SOM)."
+      ],
+      [
+        "Hebbian learning rule?",
+        "Neurons that fire together wire together: w_new = w_old + xi·y."
+      ],
+      [
+        "Perceptron learning rule?",
+        "If y ≠ t: w_new = w_old + α·t·x and b_new = b_old + α·t. Converges if separable."
+      ],
+      [
+        "Perceptron for bipolar AND (w = 0, b = 0, α = 1, θ = 0)?",
+        "After the first epoch: w1 = 1, w2 = 1, b = −1. Epoch 2 changes nothing."
+      ],
+      [
+        "Delta rule?",
+        "Δwi = α(t − y_in)·xi: gradient descent on squared error using the net input."
+      ],
+      [
+        "Perceptron vs delta rule?",
+        "Perceptron updates only on wrong outputs; delta updates on every pattern using the raw error."
+      ],
+      [
+        "Competitive learning?",
+        "Neurons compete; only the winner updates: w_new = w_old + α(x − w_old)."
+      ],
+      [
+        "Single vs multilayer feed-forward?",
+        "Single layer solves only linearly separable problems; multilayer (hidden layers) handles XOR-type problems."
+      ],
+      [
+        "Backpropagation steps?",
+        "Initialise weights, forward pass, compute error, propagate error back, update weights, repeat."
+      ],
+      [
+        "Backprop deltas for sigmoid?",
+        "Output: δk = (tk − yk)·yk(1 − yk). Hidden: δj = (Σ δk·wjk)·zj(1 − zj)."
+      ],
+      [
+        "Role of the learning rate?",
+        "Too large: oscillation. Too small: slow learning. Usually between 0 and 1."
+      ],
+      [
+        "Kohonen self-organising map?",
+        "Output nodes in a grid compete; winner and neighbours move toward the input: w += α(x − w)."
+      ],
+      [
+        "SOM training steps?",
+        "Init weights, pick input, find winner by smallest distance, update winner and neighbours, shrink α and radius."
+      ],
+      [
+        "Learning vector quantization (LVQ)?",
+        "Supervised competitive learning: winner moves toward x if classes match, away if not."
+      ],
+      [
+        "Feedback vs feed-forward networks?",
+        "Feedback networks have loops, giving memory; feed-forward flows one way."
+      ],
+      [
+        "Recurrent neural network (RNN)?",
+        "Recurrent connections carry hidden state across inputs; used for sequences."
+      ],
+      [
+        "Radial basis function network?",
+        "Input layer, hidden Gaussian units φ = exp(−‖x−c‖²/2σ²), linear output layer."
+      ]
+    ],
+    "m5": [
+      [
+        "Associative memory?",
+        "Stores patterns and retrieves them from partial or noisy cues, by content rather than address."
+      ],
+      [
+        "Auto-associative memory?",
+        "Recalls the same pattern from a noisy or partial version; W = Σ sᵀs."
+      ],
+      [
+        "Hetero-associative memory?",
+        "Maps an input pattern s to a different output t; W = Σ sᵀt."
+      ],
+      [
+        "Hebb rule for storage matrix?",
+        "W = Σp s(p)ᵀ t(p), a sum of outer products."
+      ],
+      [
+        "Auto-associative: store s = [1 1 −1 −1]. W and recall?",
+        "W = sᵀs (rows: 1 1 −1 −1, 1 1 −1 −1, −1 −1 1 1, −1 −1 1 1). s·W = [4 4 −4 −4], which thresholds back to s."
+      ],
+      [
+        "Recall rule?",
+        "y_in = x·W, then output = bipolar threshold of y_in."
+      ],
+      [
+        "Capacity for orthogonal patterns?",
+        "Up to n − 1 mutually orthogonal bipolar patterns of length n."
+      ],
+      [
+        "Cross-talk?",
+        "Interference between stored non-orthogonal patterns that distorts recall."
+      ],
+      [
+        "Binary to bipolar conversion?",
+        "s = 2x − 1, before building W."
+      ],
+      [
+        "Bidirectional associative memory (BAM)?",
+        "Two-layer hetero-associative net: X→Y with W, Y→X with Wᵀ, iterating until stable."
+      ],
+      [
+        "BAM weights and recall?",
+        "W = Σ s(p)ᵀ t(p); y = f(xW), x = f(yWᵀ)."
+      ],
+      [
+        "BAM stability?",
+        "Iteration reaches a stable pair (x, y) and stops; guaranteed by an energy function."
+      ],
+      [
+        "Hopfield network?",
+        "Fully connected recurrent auto-associative net with symmetric weights wij = wji and wii = 0."
+      ],
+      [
+        "Hopfield weights?",
+        "wij = Σp si(p)·sj(p) for i ≠ j, wii = 0."
+      ],
+      [
+        "Hopfield update rule?",
+        "yi = sign(xi + Σj yj·wji), updating one node at a time in random order."
+      ],
+      [
+        "Hopfield energy function?",
+        "E = −½ ΣΣ wij·yi·yj − Σ xi·yi. It never increases, so the net settles in a minimum."
+      ],
+      [
+        "Hopfield capacity?",
+        "About 0.15·n patterns for n neurons."
+      ],
+      [
+        "Spurious states?",
+        "Stable states that are not stored patterns, such as negatives or mixtures."
+      ],
+      [
+        "Hebbian learning in associative memory?",
+        "Strengthen wij when units i and j are active together: Δwij = xi·yj."
+      ],
+      [
+        "Correlation learning?",
+        "Δwij = c·xi·tj: weight change proportional to input-target correlation."
+      ],
+      [
+        "Auto vs hetero: examples?",
+        "Auto: restore a noisy letter image. Hetero: map a word to its translation."
+      ],
+      [
+        "Why use a Hopfield net as memory?",
+        "Content-addressable: a corrupted input rolls downhill in energy to the nearest stored pattern."
+      ]
+    ],
+    "m6": [
+      [
+        "What is a fuzzy set?",
+        "Each element has a membership degree μ(x) in [0,1]: A = {(x, μA(x))}."
+      ],
+      [
+        "Crisp vs fuzzy set?",
+        "Crisp: membership 0 or 1 (sharp). Fuzzy: gradual membership between 0 and 1."
+      ],
+      [
+        "Support, core, height?",
+        "Support: μ > 0. Core: μ = 1. Height: maximum μ."
+      ],
+      [
+        "Fuzzy union, intersection, complement?",
+        "max(μA, μB), min(μA, μB), and 1 − μA."
+      ],
+      [
+        "Triangular membership function?",
+        "μ(x) = max(min((x−a)/(b−a), (c−x)/(c−b)), 0)."
+      ],
+      [
+        "Trapezoidal membership function?",
+        "μ(x) = max(min((x−a)/(b−a), 1, (d−x)/(d−c)), 0): flat top between b and c."
+      ],
+      [
+        "Gaussian membership function?",
+        "μ(x) = exp(−(x−c)²/(2σ²)); c is the centre, σ the width."
+      ],
+      [
+        "Sigmoid membership function?",
+        "μ(x) = 1/(1+e^(−a(x−c))); open-ended, good for ‘high’ or ‘low’."
+      ],
+      [
+        "0.5-cut and strong 0.5-cut of A = {(1,0.2),(2,0.5),(3,0.8),(4,1),(5,0.7),(6,0.3)}?",
+        "α-cut {2,3,4,5}; strong α-cut {3,4,5}."
+      ],
+      [
+        "α-cut definition?",
+        "Aα = {x : μA(x) ≥ α}. The strong α-cut uses μA(x) > α."
+      ],
+      [
+        "Fuzzy relation?",
+        "A fuzzy subset of A×B giving a degree μR(x,y) to each pair, stored as a matrix."
+      ],
+      [
+        "Max-min composition?",
+        "(R∘S)(x,z) = max over y of min(μR(x,y), μS(y,z))."
+      ],
+      [
+        "Linguistic variable and hedges?",
+        "A variable with word values (cold, warm, hot); hedges like ‘very’ (μ²) modify them."
+      ],
+      [
+        "Structure of a fuzzy rule?",
+        "IF x is A AND y is B THEN z is C, with AND = min and OR = max."
+      ],
+      [
+        "Steps of a fuzzy inference system?",
+        "Fuzzification, rule evaluation, aggregation, defuzzification."
+      ],
+      [
+        "Fuzzification vs defuzzification?",
+        "Fuzzification turns crisp inputs into memberships; defuzzification turns the fuzzy output into one crisp value."
+      ],
+      [
+        "Centre of gravity method?",
+        "x* = ∫μ(x)·x dx / ∫μ(x) dx, the centroid of the aggregated output."
+      ],
+      [
+        "Mean, smallest, largest of max?",
+        "MoM: average of x at maximum μ. SoM: smallest such x. LoM: largest such x."
+      ],
+      [
+        "Mamdani FIS?",
+        "Fuzzy consequents, aggregated with max and defuzzified (often by centroid); intuitive for control."
+      ],
+      [
+        "Mamdani tipping controller?",
+        "Inputs service and food (0–10); output tip (cheap, average, generous); rules like IF service poor THEN tip cheap; centroid gives the tip."
+      ],
+      [
+        "Takagi-Sugeno (TSK) model?",
+        "Consequent is a function: IF x is A AND y is B THEN z = px + qy + r; output is a weighted average."
+      ],
+      [
+        "Mamdani vs Sugeno?",
+        "Mamdani: fuzzy outputs, needs defuzzification. Sugeno: crisp functions, more efficient, suits adaptive tuning."
+      ],
+      [
+        "ANFIS?",
+        "Adaptive Neuro-Fuzzy Inference System: a Sugeno FIS as a 5-layer adaptive network, trained with a hybrid of least squares and gradient descent."
+      ],
+      [
+        "CANFIS?",
+        "Co-active neuro-fuzzy inference system: extends ANFIS with multiple outputs and neural-network consequents."
+      ],
+      [
+        "Genetic algorithm?",
+        "Evolution-inspired optimiser: a population of chromosomes improved by selection, crossover and mutation."
+      ],
+      [
+        "Chromosome, fitness, crossover, mutation?",
+        "Chromosome: encoded solution. Fitness: quality score. Crossover: swap parts of two parents. Mutation: random small change."
+      ],
+      [
+        "Steps of a genetic algorithm?",
+        "Initialise population, evaluate fitness, select parents, crossover, mutate, form the next generation, repeat."
+      ]
+    ]
+  }
+}

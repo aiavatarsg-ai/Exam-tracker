@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+
+# Secrets. Ignore every .env variant, then opt the template back in so it can
+# be committed. This catches .env, .env.local, .env.local.bak and friends —
+# .env*.local alone misses the .bak backups, which hold the service-role key.
+.env*
+!.env.example
+
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts

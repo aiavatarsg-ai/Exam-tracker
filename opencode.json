@@ -1,0 +1,14 @@
+{
+  "mcp": {
+    "servers": {
+      "mobbin": {
+        "type": "remote",
+        "url": "https://api.mobbin.com/mcp"
+      },
+      "watermelon": {
+        "type": "remote",
+        "url": "https://mcp.watermelon.sh/mcp"
+      }
+    }
+  }
+}
